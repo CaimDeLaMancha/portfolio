@@ -1,0 +1,17 @@
+# Sistema e editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VS Code (configurações locais)
+.vscode/
+
+# Logs
+*.log
+
+# Python (scripts de validação em comprovacoes/)
+__pycache__/
+*.pyc
+
+# Local issue tracker (não usado: issues vivem no GitHub)
+.scratch/

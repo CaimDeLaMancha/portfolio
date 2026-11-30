@@ -1,0 +1,56 @@
+{
+  "desktop": {
+    "titulo": "Caio Miguel | Portfólio Pessoal e Profissional",
+    "h1": 1,
+    "secoes": 6,
+    "artigos": 14,
+    "listas_ul": 6,
+    "listas_ol": 2,
+    "tabelas": 1,
+    "formularios": 1,
+    "imagens_ok": true,
+    "links_internos_ok": true,
+    "sem_rolagem_horizontal": true,
+    "fonte_corpo": "Inter, sans-serif"
+  },
+  "form_vazio": {
+    "texto": "Por favor, preencha seu nome, e-mail e mensagem corretamente.",
+    "classe": "erro",
+    "nome": "",
+    "email": "",
+    "mensagem": ""
+  },
+  "form_email_invalido": {
+    "texto": "Informe um e-mail válido, como nome@exemplo.com.",
+    "classe": "erro",
+    "nome": "Maria Silva",
+    "email": "email-invalido",
+    "mensagem": "Mensagem de teste"
+  },
+  "foco_email": "email",
+  "form_valido": {
+    "texto": "Obrigado pelo contato, Maria Silva! Sua mensagem foi registrada com sucesso.",
+    "classe": "sucesso",
+    "nome": "",
+    "email": "",
+    "mensagem": ""
+  },
+  "nao_recarregou": true,
+  "tablet_768": {
+    "sem_rolagem_horizontal": true,
+    "menu_vertical": "column",
+    "colunas_hero": "678px"
+  },
+  "mobile_390": {
+    "sem_rolagem_horizontal": true,
+    "menu_vertical": "column",
+    "colunas_hero": "300px",
+    "largura_main": 390,
+    "largura_viewport": 390
+  },
+  "validador_html": "captura por URL indisponível (desafio anti-robô): Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"text=Document checking completed\") to be visible\n",
+  "validador_css": " Serviço de validação de CSS do W3C\n\nResultados da validação CSS do W3C para https://caimdelamancha.github.io/meu-portfolio/css/style.css (CSS nível 3 + SVG)\n\nIr para: Alertas (4) CSS validada\nResultados da validação CSS do W3C para https://caimdelamancha.github.io/meu-portfolio/css/style.css (CSS n",
+  "erros_console": [],
+  "url": "https://caimdelamancha.github.io/meu-portfolio/",
+  "data": "2026-11-30 19:21:09"
+}

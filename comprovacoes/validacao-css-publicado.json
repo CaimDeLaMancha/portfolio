@@ -1,0 +1,48 @@
+{
+  "cssvalidation" : {
+     "uri"       : "https://caimdelamancha.github.io/meu-portfolio/css/style.css",
+     "checkedby" : "http://www.w3.org/2005/07/css-validator",
+     "csslevel"  : "css3",
+     "date"      : "2026-11-30T10:18:12Z",
+     "timestamp" : "1796077092738",
+     "validity"  : true,
+     "result"    : {
+		"errorcount"   : 0,
+		"warningcount" : 4
+                   }
+       ,
+     "warnings"   : [
+      {
+         "source"  : "https://caimdelamancha.github.io/meu-portfolio/css/style.css",
+         "line"    : 239,
+         "message" :  "Due to their dynamic nature, CSS variables are currently not statically checked",
+         "type"    :  "css-variable",
+         "level"   : 0
+      }
+     ,
+      {
+         "source"  : "https://caimdelamancha.github.io/meu-portfolio/css/style.css",
+         "line"    : 283,
+         "message" :  "Due to their dynamic nature, CSS variables are currently not statically checked",
+         "type"    :  "css-variable",
+         "level"   : 0
+      }
+     ,
+      {
+         "source"  : "https://caimdelamancha.github.io/meu-portfolio/css/style.css",
+         "line"    : 303,
+         "message" :  "Due to their dynamic nature, CSS variables are currently not statically checked",
+         "type"    :  "css-variable",
+         "level"   : 0
+      }
+     ,
+      {
+         "source"  : "https://caimdelamancha.github.io/meu-portfolio/css/style.css",
+         "line"    : 534,
+         "message" :  "Due to their dynamic nature, CSS variables are currently not statically checked",
+         "type"    :  "css-variable",
+         "level"   : 0
+      }
+                     ]
+    }
+}

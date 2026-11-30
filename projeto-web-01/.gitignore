@@ -1,0 +1,10 @@
+# Sistema e editor
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VS Code (configurações locais)
+.vscode/
+
+# Logs
+*.log
