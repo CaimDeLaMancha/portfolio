@@ -11,10 +11,19 @@ Site de portfólio desenvolvido com **HTML5, CSS3 e JavaScript puro**, sem frame
 
 O site reúne, em uma página única e responsiva:
 
-- **Área pessoal:** apresentação, interesses, objetivos e formação.
-- **Área profissional:** habilidades, experiência como jovem aprendiz e projetos.
-- **Tabela** com a rotina semanal de estudos.
+- **Perfil:** apresentação, interesses e o que estou estudando no momento.
+- **Competências:** cards com habilidades, tabela de ferramentas e experiência como jovem aprendiz.
+- **Projetos:** portfólio publicado e sistema de controle de estoque em Python.
+- **Trajetória:** linha do tempo de formação e prática profissional.
 - **Formulário de contato** com validação e mensagem de retorno em JavaScript.
+
+## Identidade visual
+
+- Tema escuro editorial: fundo `#0a0a0a`, superfícies `#101010` e um único acento em laranja queimado.
+- Tipografia: **Big Shoulders Display** (títulos), **Instrument Sans** (texto) e **IBM Plex Mono** (rótulos e dados).
+- Linhas finas, numeração de seções, tabela e cards com bordas discretas, sem gradientes ou efeitos decorativos.
+- Menu compacto com botão de abertura em telas de até 768px, além da versão empilhada exigida no roteiro.
+- Movimento reduzido respeitado via `prefers-reduced-motion`.
 
 ## Estrutura de arquivos
 
@@ -55,9 +64,9 @@ Não há dependências, instalação ou etapa de build. O site é 100% estático
 - Imagens com texto alternativo e favicon.
 - Formulário de contato com validação em JavaScript (`preventDefault`, `trim`, mensagens de erro e sucesso, `reset`).
 - Layout com Flexbox e CSS Grid, variáveis CSS, reset global e media query para telas de até 768px.
-- Acessibilidade: link "pular para o conteúdo", foco visível, `aria-labelledby`, `aria-live` e `role="status"`.
+- Acessibilidade: link "pular para o conteúdo", foco visível, `aria-labelledby`, `aria-live`, `role="status"` e menu com `aria-expanded`.
 - HTML validado no W3C Markup Validator sem erros ou avisos.
-- CSS validado no W3C CSS Validator sem erros ou avisos.
+- CSS validado no W3C CSS Validator sem erros. Restam 4 alertas informativos do próprio validador sobre variáveis CSS ("not statically checked"), inerentes ao uso de variáveis exigido na atividade.
 
 ## Validação
 

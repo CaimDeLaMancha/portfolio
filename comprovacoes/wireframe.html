@@ -1,219 +1,551 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<title>Wireframe — Portfólio Caio Miguel</title>
-<style>
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    padding: 32px;
-    background: #eef2f7;
-    font-family: "Segoe UI", Arial, sans-serif;
-    color: #334155;
-  }
-  .folha {
-    width: 1100px;
-    margin: 0 auto;
-    background: #ffffff;
-    border: 2px solid #94a3b8;
-    padding: 28px;
-  }
-  h1 { margin: 0 0 4px; font-size: 22px; color: #0f172a; }
-  .subtitulo { margin: 0 0 24px; font-size: 13px; color: #64748b; }
-  .bloco {
-    border: 2px dashed #64748b;
-    border-radius: 6px;
-    padding: 12px;
-    margin-bottom: 16px;
-    position: relative;
-    background: #f8fafc;
-  }
-  .rotulo {
-    position: absolute;
-    top: -10px;
-    left: 10px;
-    background: #1e293b;
-    color: #ffffff;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .4px;
-    padding: 2px 8px;
-    border-radius: 10px;
-  }
-  .topo { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 64px; }
-  .marca { display: flex; align-items: center; gap: 10px; }
-  .avatar { width: 38px; height: 38px; border-radius: 50%; border: 2px solid #475569; }
-  .linha { height: 8px; background: #cbd5e1; border-radius: 4px; }
-  .menu { display: flex; gap: 10px; }
-  .menu span { display: block; width: 58px; height: 9px; background: #cbd5e1; border-radius: 4px; }
-  .hero { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; align-items: center; min-height: 190px; }
-  .hero h2 { margin: 0 0 10px; font-size: 26px; color: #0f172a; }
-  .hero .linha { margin-bottom: 8px; }
-  .foto { width: 120px; height: 120px; border: 2px dashed #475569; border-radius: 50%; margin: 0 auto; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #64748b; }
-  .titulo-secao { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 17px; color: #0f172a; }
-  .titulo-secao::before { content: ""; width: 6px; height: 20px; background: #2563eb; border-radius: 2px; }
-  .duas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  .tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .quatro { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-  .card { border: 1.5px solid #94a3b8; border-radius: 6px; padding: 12px; background: #ffffff; min-height: 96px; }
-  .card .linha { margin-bottom: 7px; }
-  .card .curta { width: 55%; }
-  .card .media { width: 78%; }
-  .tag { display: inline-block; width: 44px; height: 12px; border: 1px solid #94a3b8; border-radius: 8px; margin: 8px 4px 0 0; }
-  .tabela { width: 100%; border-collapse: collapse; font-size: 12px; }
-  .tabela th, .tabela td { border: 1px solid #94a3b8; padding: 7px; text-align: left; }
-  .tabela th { background: #e2e8f0; }
-  .form .campo { height: 26px; border: 1px solid #94a3b8; border-radius: 4px; margin-bottom: 9px; background: #fff; }
-  .form .campo.alto { height: 62px; }
-  .form .botao { width: 130px; height: 28px; background: #1e293b; border-radius: 4px; }
-  .rodape { display: flex; justify-content: space-between; align-items: center; min-height: 50px; }
-  .nota { font-size: 11px; color: #64748b; margin-top: 6px; }
-</style>
-</head>
-<body>
-<div class="folha">
-  <h1>Wireframe — Portfólio Pessoal e Profissional</h1>
-  <p class="subtitulo">Caio Miguel Dias Pereira · HTML5, CSS3 e JavaScript · Estrutura planejada antes da codificação</p>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe — Portfólio Caio Miguel</title>
+    <style>
+      :root {
+        --tinta: #2b2b2b;
+        --cinza: #8a8a8a;
+        --claro: #d8d8d8;
+        --papel: #f4f2ee;
+      }
 
-  <div class="bloco topo">
-    <span class="rotulo">header</span>
-    <div class="marca">
-      <div class="avatar"></div>
-      <div>
-        <div class="linha" style="width:110px"></div>
-        <div class="linha" style="width:150px; margin-top:6px"></div>
-      </div>
-    </div>
-    <div>
-      <span class="rotulo" style="left:auto; right:10px;">nav</span>
-      <div class="menu"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-    </div>
-  </div>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
 
-  <div class="bloco hero">
-    <span class="rotulo">main &gt; section#inicio</span>
-    <div>
-      <h2>Apresentação (hero)</h2>
-      <div class="linha" style="width:90%"></div>
-      <div class="linha" style="width:75%"></div>
-      <div class="linha" style="width:82%"></div>
-      <div class="linha" style="width:60%"></div>
-      <div style="display:flex; gap:10px; margin-top:14px">
-        <div style="width:110px;height:30px;background:#1e293b;border-radius:4px"></div>
-        <div style="width:130px;height:30px;border:1.5px solid #1e293b;border-radius:4px"></div>
-      </div>
-    </div>
-    <div>
-      <div class="foto">foto de perfil</div>
-      <div class="linha" style="width:80px;margin:10px auto 0"></div>
-    </div>
-  </div>
+      body {
+        background: var(--papel);
+        color: var(--tinta);
+        font-family: "Courier New", monospace;
+        font-size: 12px;
+        line-height: 1.5;
+      }
 
-  <div class="bloco">
-    <span class="rotulo">section#pessoal</span>
-    <h3 class="titulo-secao">Área pessoal</h3>
-    <div class="duas">
-      <div class="card">
-        <div class="linha" style="width:45%"></div>
-        <div class="linha media"></div><div class="linha"></div><div class="linha curta"></div>
-      </div>
-      <div class="card">
-        <div class="linha" style="width:55%"></div>
-        <div class="linha media"></div><div class="linha"></div><div class="linha" style="width:65%"></div>
-        <div class="nota">lista não ordenada (ul)</div>
-      </div>
-    </div>
-    <div class="card" style="margin-top:16px">
-      <div class="linha" style="width:40%"></div>
-      <div class="linha media"></div><div class="linha"></div><div class="linha curta"></div>
-      <div class="nota">lista ordenada (ol) — objetivos</div>
-    </div>
-  </div>
+      .folha {
+        width: 1100px;
+        margin: 40px auto;
+        padding: 40px;
+        background: #ffffff;
+        border: 1px solid #cfcfcf;
+      }
 
-  <div class="bloco">
-    <span class="rotulo">section#profissional</span>
-    <h3 class="titulo-secao">Área profissional</h3>
-    <div class="quatro">
-      <div class="card"><div class="linha" style="width:60%"></div><div class="linha"></div><div class="linha media"></div></div>
-      <div class="card"><div class="linha" style="width:55%"></div><div class="linha"></div><div class="linha media"></div></div>
-      <div class="card"><div class="linha" style="width:65%"></div><div class="linha"></div><div class="linha media"></div></div>
-      <div class="card"><div class="linha" style="width:50%"></div><div class="linha"></div><div class="linha media"></div></div>
-    </div>
-    <div class="nota">article (cards de habilidades) + CSS Grid</div>
-    <div class="card" style="margin-top:16px;border-left:5px solid #2563eb">
-      <div class="linha" style="width:42%"></div>
-      <div class="linha media"></div><div class="linha"></div><div class="linha curta"></div>
-      <div class="nota">article — experiência profissional</div>
-    </div>
-  </div>
+      .cabecalho-doc {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 24px;
+        padding-bottom: 14px;
+        border-bottom: 2px solid var(--tinta);
+        margin-bottom: 28px;
+      }
 
-  <div class="bloco">
-    <span class="rotulo">section#projetos</span>
-    <h3 class="titulo-secao">Projetos</h3>
-    <div class="duas">
-      <div class="card">
-        <div class="linha" style="width:50%"></div>
-        <div class="linha media"></div><div class="linha"></div><div class="linha curta"></div>
-        <span class="tag"></span><span class="tag"></span><span class="tag"></span>
-        <div class="nota">link do projeto</div>
-      </div>
-      <div class="card">
-        <div class="linha" style="width:55%"></div>
-        <div class="linha media"></div><div class="linha"></div><div class="linha curta"></div>
-        <span class="tag"></span><span class="tag"></span><span class="tag"></span>
-        <div class="nota">descrição do projeto</div>
-      </div>
-    </div>
-  </div>
+      .cabecalho-doc h1 {
+        font-size: 18px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
 
-  <div class="bloco">
-    <span class="rotulo">section#formacao</span>
-    <h3 class="titulo-secao">Formação e trajetória</h3>
-    <div class="duas">
-      <div class="card">
-        <div class="linha" style="width:45%"></div>
-        <div class="linha media"></div><div class="linha"></div><div class="linha"></div><div class="linha curta"></div>
-        <div class="nota">linha do tempo (ol)</div>
+      .cabecalho-doc p {
+        color: var(--cinza);
+        text-align: right;
+      }
+
+      .bloco {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 12px 14px;
+        border: 1px solid var(--tinta);
+        margin-bottom: 12px;
+        background: #fbfbfb;
+      }
+
+      .bloco.tracejado {
+        border-style: dashed;
+        color: var(--cinza);
+      }
+
+      .bloco .nav {
+        display: flex;
+        gap: 12px;
+        font-size: 10px;
+        color: var(--cinza);
+      }
+
+      .foto {
+        width: 180px;
+        height: 180px;
+        flex: 0 0 180px;
+        border: 1px dashed var(--cinza);
+        display: grid;
+        place-items: center;
+        color: var(--cinza);
+        font-size: 10px;
+        text-align: center;
+      }
+
+      .hero {
+        display: flex;
+        gap: 24px;
+        padding: 24px 0;
+        border-bottom: 1px solid var(--claro);
+        margin-bottom: 16px;
+      }
+
+      .hero-texto {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .nome {
+        font-size: 58px;
+        line-height: 0.95;
+        letter-spacing: -1px;
+        font-weight: bold;
+        text-transform: uppercase;
+        color: #c9c9c9;
+        border-bottom: 1px dashed var(--claro);
+        padding-bottom: 12px;
+      }
+
+      .nome span {
+        display: block;
+      }
+
+      .linha {
+        height: 8px;
+        background: var(--claro);
+        border-radius: 2px;
+      }
+
+      .linha.curta {
+        width: 60%;
+      }
+
+      .linha.media {
+        width: 80%;
+      }
+
+      .botoes {
+        display: flex;
+        gap: 10px;
+        margin-top: 8px;
+      }
+
+      .botao {
+        padding: 9px 18px;
+        border: 1px solid var(--tinta);
+        font-size: 10px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+
+      .botao.cheio {
+        background: var(--tinta);
+        color: #ffffff;
+      }
+
+      .dados {
+        display: grid;
+        gap: 6px;
+        margin-top: 14px;
+        font-size: 10px;
+        color: var(--cinza);
+      }
+
+      .dados div {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px dashed var(--claro);
+        padding-bottom: 4px;
+      }
+
+      .faixa {
+        display: flex;
+        gap: 18px;
+        overflow: hidden;
+        padding: 10px 0;
+        border-top: 1px dashed var(--cinza);
+        border-bottom: 1px dashed var(--cinza);
+        margin: 18px 0 28px;
+        font-size: 9px;
+        letter-spacing: 2px;
+        color: var(--cinza);
+        text-transform: uppercase;
+      }
+
+      .secao {
+        padding: 26px 0;
+        border-top: 1px solid var(--claro);
+      }
+
+      .secao-topo {
+        display: flex;
+        gap: 28px;
+        margin-bottom: 20px;
+      }
+
+      .numero {
+        width: 120px;
+        flex: 0 0 120px;
+        font-size: 10px;
+        letter-spacing: 1px;
+        color: var(--cinza);
+        text-transform: uppercase;
+      }
+
+      .titulo {
+        font-size: 30px;
+        line-height: 1;
+        letter-spacing: -0.5px;
+        font-weight: bold;
+      }
+
+      .subtitulo {
+        margin-top: 8px;
+        color: var(--cinza);
+        max-width: 560px;
+      }
+
+      .duas-colunas {
+        display: flex;
+        gap: 40px;
+      }
+
+      .duas-colunas > div {
+        flex: 1;
+      }
+
+      .card-grade {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 12px;
+      }
+
+      .card {
+        flex: 1 1 30%;
+        min-height: 110px;
+        border: 1px solid var(--cinza);
+        padding: 12px;
+        background: #fbfbfb;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+      }
+
+      .card.projeto {
+        flex: 1 1 45%;
+        min-height: 180px;
+      }
+
+      .card .indice {
+        font-size: 9px;
+        color: var(--cinza);
+        letter-spacing: 1px;
+      }
+
+      .card .titulo-card {
+        font-size: 12px;
+        font-weight: bold;
+      }
+
+      .etiquetas {
+        display: flex;
+        gap: 6px;
+        margin-top: auto;
+      }
+
+      .etiqueta {
+        border: 1px solid var(--claro);
+        padding: 2px 6px;
+        font-size: 8px;
+        color: var(--cinza);
+      }
+
+      .tabela {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 12px;
+        font-size: 10px;
+      }
+
+      .tabela th,
+      .tabela td {
+        border: 1px solid var(--claro);
+        padding: 7px;
+        text-align: left;
+      }
+
+      .tabela thead th {
+        background: var(--tinta);
+        color: #ffffff;
+        font-weight: normal;
+        letter-spacing: 1px;
+      }
+
+      .tabela caption {
+        caption-side: bottom;
+        padding-top: 6px;
+        text-align: left;
+        color: var(--cinza);
+        font-size: 9px;
+      }
+
+      .timeline {
+        border-left: 1px solid var(--cinza);
+        padding-left: 18px;
+        margin-top: 12px;
+        display: grid;
+        gap: 16px;
+        font-size: 11px;
+      }
+
+      .form {
+        display: grid;
+        gap: 8px;
+      }
+
+      .campo {
+        height: 30px;
+        border: 1px solid var(--claro);
+      }
+
+      .campo.alto {
+        height: 70px;
+      }
+
+      .rodape {
+        margin-top: 28px;
+        padding-top: 20px;
+        border-top: 2px solid var(--tinta);
+      }
+
+      .rodape .marca {
+        font-size: 72px;
+        line-height: 0.8;
+        color: #dcdcdc;
+        letter-spacing: -2px;
+        text-transform: uppercase;
+        font-weight: bold;
+        margin-bottom: 16px;
+      }
+
+      .rodape .base {
+        display: flex;
+        justify-content: space-between;
+        font-size: 9px;
+        color: var(--cinza);
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        border-top: 1px solid var(--claro);
+        padding-top: 10px;
+      }
+
+      .nota {
+        margin-top: 18px;
+        font-size: 10px;
+        color: var(--cinza);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="folha">
+      <div class="cabecalho-doc">
+        <h1>Wireframe — Home</h1>
+        <p>
+          Portfólio pessoal e profissional<br>
+          Caio Miguel Dias Pereira · INF04N<br>
+          Layout desktop · grade de 1100px
+        </p>
       </div>
-      <div class="card">
-        <div class="linha" style="width:48%"></div>
+
+      <div class="bloco">
+        <strong>CM &nbsp; Caio Miguel</strong>
+        <div class="nav">
+          <span>01 Início</span><span>02 Perfil</span><span>03 Competências</span>
+          <span>04 Projetos</span><span>05 Trajetória</span><span>06 Contato</span>
+        </div>
+      </div>
+
+      <div class="hero">
+        <div class="hero-texto">
+          <div class="linha curta"></div>
+          <div class="nome"><span>Caio Miguel</span><span>Dias Pereira</span></div>
+          <div class="linha media"></div>
+          <div class="linha"></div>
+          <div class="linha curta"></div>
+          <div class="botoes">
+            <span class="botao cheio">Ver projetos</span>
+            <span class="botao">Falar comigo</span>
+          </div>
+        </div>
+
+        <div class="dados" style="width: 230px">
+          <div class="foto">foto 180 × 180<br>object-fit: cover</div>
+          <div><span>Curso</span><span>INF04N</span></div>
+          <div><span>Atuação</span><span>VGX</span></div>
+          <div><span>Desde</span><span>2025</span></div>
+        </div>
+      </div>
+
+      <div class="faixa">
+        <span>HTML5 /</span><span>CSS3 /</span><span>JavaScript /</span><span>Git /</span>
+        <span>GitHub Pages /</span><span>Python /</span><span>Responsivo /</span>
+        <span>HTML5 /</span><span>CSS3 /</span><span>JavaScript /</span>
+      </div>
+
+      <div class="secao">
+        <div class="secao-topo">
+          <div class="numero">01 / Perfil</div>
+          <div>
+            <div class="titulo">Quem está por trás do código</div>
+            <div class="subtitulo">Texto introdutório curto sobre a pessoa e o momento de formação.</div>
+          </div>
+        </div>
+        <div class="duas-colunas">
+          <div style="display: grid; gap: 9px">
+            <div class="linha media"></div>
+            <div class="linha"></div>
+            <div class="linha"></div>
+            <div class="linha curta"></div>
+          </div>
+          <div>
+            <div class="linha curta" style="margin-bottom: 12px"></div>
+            <div class="linha" style="margin-bottom: 8px"></div>
+            <div class="linha" style="margin-bottom: 8px"></div>
+            <div class="linha media"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="secao">
+        <div class="secao-topo">
+          <div class="numero">02 / Competências</div>
+          <div>
+            <div class="titulo">O que eu já sei fazer</div>
+            <div class="subtitulo">Seis cards em CSS Grid + tabela de ferramentas.</div>
+          </div>
+        </div>
+        <div class="card-grade">
+          <div class="card"><span class="indice">01 / FRONT-END</span><span class="titulo-card">HTML5 e CSS3</span><div class="linha"></div><div class="linha media"></div></div>
+          <div class="card"><span class="indice">02 / INTERATIVIDADE</span><span class="titulo-card">JavaScript</span><div class="linha"></div><div class="linha media"></div></div>
+          <div class="card"><span class="indice">03 / LÓGICA</span><span class="titulo-card">Python</span><div class="linha"></div><div class="linha media"></div></div>
+          <div class="card"><span class="indice">04 / VERSIONAMENTO</span><span class="titulo-card">Git e GitHub</span><div class="linha"></div><div class="linha media"></div></div>
+          <div class="card"><span class="indice">05 / INTERFACE</span><span class="titulo-card">Design responsivo</span><div class="linha"></div><div class="linha media"></div></div>
+          <div class="card"><span class="indice">06 / ROTINA</span><span class="titulo-card">Rotinas administrativas</span><div class="linha"></div><div class="linha media"></div></div>
+        </div>
+
         <table class="tabela">
-          <tr><th>Dia</th><th>Horário</th><th>Atividade</th></tr>
-          <tr><td></td><td></td><td></td></tr>
-          <tr><td></td><td></td><td></td></tr>
-          <tr><td></td><td></td><td></td></tr>
+          <caption>Tabela de ferramentas: 3 colunas · th com --cor-primaria e texto branco</caption>
+          <thead>
+            <tr><th>Ferramenta</th><th>Para que uso</th><th>Domínio</th></tr>
+          </thead>
+          <tbody>
+            <tr><th>VS Code</th><td>Edição de código e Live Server</td><td>Uso diário</td></tr>
+            <tr><th>Git e GitHub</th><td>Versionamento e publicação</td><td>Projetos</td></tr>
+            <tr><th>HTML5 e CSS3</th><td>Estrutura e responsividade</td><td>Em formação</td></tr>
+          </tbody>
         </table>
-        <div class="nota">tabela obrigatória</div>
       </div>
-    </div>
-  </div>
 
-  <div class="bloco">
-    <span class="rotulo">section#contato</span>
-    <h3 class="titulo-secao">Contato</h3>
-    <div class="duas">
-      <div class="card form">
-        <div class="linha" style="width:45%"></div>
-        <div class="campo"></div>
-        <div class="campo"></div>
-        <div class="campo alto"></div>
-        <div class="botao"></div>
-        <div class="nota">formulário com validação em JavaScript</div>
+      <div class="secao">
+        <div class="secao-topo">
+          <div class="numero">03 / Projetos</div>
+          <div>
+            <div class="titulo">Coisas que eu construí</div>
+            <div class="subtitulo">Dois cards largos com título display, descrição, tags e link.</div>
+          </div>
+        </div>
+        <div class="card-grade">
+          <div class="card projeto">
+            <span class="indice">01 / 2026 · SITE PESSOAL</span>
+            <span class="titulo-card" style="font-size: 18px">PORTFÓLIO PESSOAL</span>
+            <div class="linha"></div><div class="linha"></div><div class="linha media"></div>
+            <div class="etiquetas"><span class="etiqueta">HTML5</span><span class="etiqueta">CSS3</span><span class="etiqueta">JAVASCRIPT</span></div>
+          </div>
+          <div class="card projeto">
+            <span class="indice">02 / 2025 · CONSOLE</span>
+            <span class="titulo-card" style="font-size: 18px">CONTROLE DE ESTOQUE</span>
+            <div class="linha"></div><div class="linha"></div><div class="linha media"></div>
+            <div class="etiquetas"><span class="etiqueta">PYTHON</span><span class="etiqueta">LISTAS</span></div>
+          </div>
+        </div>
       </div>
-      <div class="card">
-        <div class="linha" style="width:40%"></div>
-        <div class="linha media"></div><div class="linha"></div><div class="linha curta"></div>
-        <div class="nota">GitHub e localização</div>
-      </div>
-    </div>
-  </div>
 
-  <div class="bloco rodape">
-    <span class="rotulo">footer</span>
-    <div class="linha" style="width:300px"></div>
-    <div class="menu"><span></span><span></span></div>
-  </div>
-</div>
-</body>
+      <div class="secao">
+        <div class="secao-topo">
+          <div class="numero">04 / Trajetória</div>
+          <div>
+            <div class="titulo">Formação e prática</div>
+            <div class="subtitulo">Linha do tempo à esquerda e card de experiência à direita.</div>
+          </div>
+        </div>
+        <div class="duas-colunas">
+          <div class="timeline">
+            <div><strong>Ensino Médio</strong><br><span style="color: var(--cinza)">Em andamento</span></div>
+            <div><strong>Técnico em Informática — INF04N</strong><br><span style="color: var(--cinza)">Em andamento</span></div>
+            <div><strong>Aprendizagem Profissional</strong><br><span style="color: var(--cinza)">2025 a 2027</span></div>
+            <div><strong>Estudos próprios</strong><br><span style="color: var(--cinza)">HTML, CSS, JS e Python</span></div>
+          </div>
+          <div class="card" style="min-height: 220px">
+            <span class="indice">ATUAL / EXPERIÊNCIA</span>
+            <span class="titulo-card" style="font-size: 18px">JOVEM APRENDIZ</span>
+            <div class="linha curta"></div>
+            <div class="linha"></div><div class="linha"></div><div class="linha media"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="secao">
+        <div class="secao-topo">
+          <div class="numero">05 / Contato</div>
+          <div>
+            <div class="titulo">Vamos conversar</div>
+            <div class="subtitulo">Canais à esquerda e formulário validado em JavaScript à direita.</div>
+          </div>
+        </div>
+        <div class="duas-colunas">
+          <div>
+            <div class="linha media" style="margin-bottom: 12px"></div>
+            <div class="linha" style="margin-bottom: 6px"></div>
+            <div class="linha" style="margin-bottom: 6px"></div>
+            <div class="linha curta"></div>
+          </div>
+          <div class="card" style="padding: 16px">
+            <span class="titulo-card" style="margin-bottom: 10px">ENVIE UMA MENSAGEM</span>
+            <div class="form">
+              <div class="campo"></div>
+              <div class="campo"></div>
+              <div class="campo alto"></div>
+              <div class="botao cheio" style="text-align: center">Enviar mensagem</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="rodape">
+        <div class="marca">Caio Miguel</div>
+        <div class="base">
+          <span>© 2026 Caio Miguel Dias Pereira</span>
+          <span>HTML5 · CSS3 · JavaScript</span>
+          <span>GitHub · Voltar ao topo</span>
+        </div>
+      </div>
+
+      <p class="nota">
+        Medidas principais: main 1100px · foto 180 × 180 · cards com raio de 8px ·
+        formulário com campos de 100% · menu empilhado até 768px.
+      </p>
+    </div>
+  </body>
 </html>

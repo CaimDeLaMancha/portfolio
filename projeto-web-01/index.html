@@ -6,16 +6,17 @@
     <title>Caio Miguel | Portfólio Pessoal e Profissional</title>
     <meta
       name="description"
-      content="Portfólio pessoal e profissional de Caio Miguel, estudante do curso Técnico em Informática (turma INF04N), com habilidades, projetos e formas de contato."
+      content="Portfólio pessoal e profissional de Caio Miguel Dias Pereira, estudante do curso Técnico em Informática (turma INF04N), com habilidades, projetos e formas de contato."
    >
     <meta name="author" content="Caio Miguel Dias Pereira">
+    <meta name="theme-color" content="#0a0a0a">
 
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap"
       rel="stylesheet"
    >
 
@@ -25,328 +26,449 @@
   <body>
     <a class="pular-link" href="#conteudo">Pular para o conteúdo principal</a>
 
-    <!-- Cabeçalho -->
-    <header>
-      <div class="marca">
-        <span class="marca-iniciais" aria-hidden="true">CM</span>
-        <p class="marca-texto">
-          <span class="marca-nome">Caio Miguel</span>
-          <span class="marca-descricao">Portfólio pessoal e profissional</span>
+    <header class="topo">
+      <div class="topo-barra">
+        <a class="marca" href="#inicio">
+          <span class="marca-iniciais" aria-hidden="true">CM</span>
+          <span class="marca-texto">
+            <span class="marca-nome">Caio Miguel</span>
+            <span class="marca-descricao">Portfólio 2026</span>
+          </span>
+        </a>
+
+        <p class="topo-status">
+          <span class="ponto" aria-hidden="true"></span>
+          INF04N · Montes Claros, MG
         </p>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+        >
+          Menu
+        </button>
       </div>
 
-      <nav aria-label="Navegação principal">
+      <nav id="menu-principal" aria-label="Navegação principal">
         <ul>
-          <li><a href="#inicio">Início</a></li>
-          <li><a href="#pessoal">Pessoal</a></li>
-          <li><a href="#profissional">Profissional</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#formacao">Formação</a></li>
-          <li><a href="#contato">Contato</a></li>
+          <li><a href="#inicio"><span aria-hidden="true">01</span>Início</a></li>
+          <li><a href="#pessoal"><span aria-hidden="true">02</span>Perfil</a></li>
+          <li><a href="#profissional"><span aria-hidden="true">03</span>Competências</a></li>
+          <li><a href="#projetos"><span aria-hidden="true">04</span>Projetos</a></li>
+          <li><a href="#formacao"><span aria-hidden="true">05</span>Trajetória</a></li>
+          <li><a href="#contato"><span aria-hidden="true">06</span>Contato</a></li>
         </ul>
       </nav>
     </header>
 
-    <!-- Conteúdo principal -->
     <main id="conteudo">
-      <!-- Apresentação -->
       <section id="inicio" class="hero" aria-labelledby="titulo-inicio">
-        <div class="hero-conteudo">
-          <p class="etiqueta">Estudante de Informática · Montes Claros/MG</p>
-          <h1 id="titulo-inicio">Caio Miguel</h1>
-          <p class="hero-subtitulo">Portfólio pessoal e profissional</p>
-          <p>
-            Sou estudante do curso Técnico em Informática (turma INF04N) e
-            atuo como jovem aprendiz em ocupações administrativas. Este site
-            reúne minha trajetória, minhas habilidades, os projetos que
-            desenvolvo e a melhor forma de falar comigo.
-          </p>
-          <div class="hero-acoes">
-            <a class="botao" href="#projetos">Ver projetos</a>
-            <a class="botao botao-secundario" href="#contato">Entrar em contato</a>
+        <div class="hero-topo">
+          <p class="etiqueta">Portfólio pessoal e profissional</p>
+          <p class="hero-local">Montes Claros — Minas Gerais, Brasil</p>
+        </div>
+
+        <h1 id="titulo-inicio" class="hero-nome">
+          <span>Caio Miguel</span>
+          <span>Dias Pereira</span>
+        </h1>
+
+        <div class="hero-base">
+          <div class="hero-texto">
+            <p class="hero-funcao">Estudante de Informática &amp; desenvolvedor web em formação</p>
+            <p class="hero-descricao">
+              Construo páginas com HTML5, CSS3 e JavaScript puro. Estou no curso
+              Técnico em Informática (turma INF04N) e atuo como jovem aprendiz em
+              rotinas administrativas na VGX Contact Center Norte.
+            </p>
+            <div class="hero-acoes">
+              <a class="botao" href="#projetos">Ver projetos</a>
+              <a class="link-seta" href="#contato">Falar comigo <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <div class="hero-lateral">
+            <figure class="retrato">
+              <img
+                src="assets/foto-perfil.jpg"
+                alt="Monograma com as iniciais CM, imagem provisória do perfil de Caio Miguel"
+                width="180"
+                height="180"
+             >
+              <figcaption>
+                <span>Caio Miguel Dias Pereira</span>
+                <small>Imagem provisória</small>
+              </figcaption>
+            </figure>
+
+            <dl class="hero-dados">
+              <div>
+                <dt>Curso</dt>
+                <dd>Técnico em Informática · INF04N</dd>
+              </div>
+              <div>
+                <dt>Atuação</dt>
+                <dd>Jovem Aprendiz · VGX</dd>
+              </div>
+              <div>
+                <dt>Desde</dt>
+                <dd><time datetime="2025-05">Maio de 2025</time></dd>
+              </div>
+            </dl>
           </div>
         </div>
 
-        <figure class="hero-foto">
-          <img
-            src="assets/foto-perfil.jpg"
-            alt="Monograma com as iniciais CM, imagem provisória do perfil de Caio Miguel"
-            width="180"
-            height="180"
-         >
-          <figcaption>Caio Miguel Dias Pereira</figcaption>
-        </figure>
+        <div class="hero-rodape">
+          <p><span class="linha" aria-hidden="true"></span> Deslize para ver mais</p>
+          <p>16° 43' S · 43° 51' W</p>
+        </div>
       </section>
 
-      <!-- Área pessoal -->
-      <section id="pessoal" aria-labelledby="titulo-pessoal">
-        <h2 id="titulo-pessoal">Área pessoal</h2>
-        <p class="secao-intro">
-          Um pouco sobre quem eu sou, o que estudo e quais objetivos estou
-          perseguindo.
-        </p>
+      <div class="faixa" aria-hidden="true">
+        <div class="faixa-trilho">
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git &amp; GitHub</span>
+          <span>GitHub Pages</span><span>Python</span><span>Design responsivo</span><span>Acessibilidade</span>
+          <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git &amp; GitHub</span>
+          <span>GitHub Pages</span><span>Python</span><span>Design responsivo</span><span>Acessibilidade</span>
+        </div>
+      </div>
 
-        <div class="duas-colunas">
-          <article class="cartao">
-            <h3>Sobre mim</h3>
-            <p>
+      <section id="pessoal" class="secao" aria-labelledby="titulo-pessoal">
+        <div class="secao-cabecalho">
+          <p class="secao-numero"><span>01</span> Perfil</p>
+          <div>
+            <h2 id="titulo-pessoal">Quem está por trás do código</h2>
+            <p class="secao-intro">
+              Um pouco sobre a pessoa, o momento de formação e o que me move a
+              estudar desenvolvimento web.
+            </p>
+          </div>
+        </div>
+
+        <div class="secao-corpo duas-colunas">
+          <div class="texto-editorial">
+            <p class="destaque">
               Moro em Montes Claros, Minas Gerais, e estudo Informática com foco
-              em desenvolvimento web. Gosto de entender como as páginas
-              funcionam por dentro: a estrutura do HTML, a organização visual do
-              CSS e a lógica do JavaScript.
+              em desenvolvimento web.
+            </p>
+            <p>
+              Gosto de entender como as páginas funcionam por dentro: a estrutura
+              do HTML, a organização visual do CSS e a lógica do JavaScript. Cada
+              projeto é uma oportunidade de testar uma ideia nova e deixar o
+              código mais claro do que estava antes.
             </p>
             <p>
               Além do curso técnico, participo de um programa de aprendizagem
               profissional em ocupações administrativas, onde desenvolvo
-              organização, responsabilidade e atendimento ao público — hábitos
+              organização, responsabilidade e atendimento ao público. São hábitos
               que levo também para os estudos e para os projetos.
             </p>
-          </article>
+          </div>
 
-          <article class="cartao">
-            <h3>Interesses e áreas de estudo</h3>
-            <ul class="lista-destaque">
-              <li>Desenvolvimento web com HTML5, CSS3 e JavaScript</li>
-              <li>Lógica de programação e programação em Python</li>
-              <li>Organização de código e versionamento com Git</li>
-              <li>Design de interfaces simples, acessíveis e responsivas</li>
+          <div class="bloco-lateral">
+            <h3 class="rotulo">Estudando agora</h3>
+            <ul class="lista-tecnica">
+              <li><span>01</span>HTML5 semântico e acessibilidade</li>
+              <li><span>02</span>CSS3: Grid, Flexbox e variáveis</li>
+              <li><span>03</span>JavaScript puro e lógica de programação</li>
+              <li><span>04</span>Python e versionamento com Git</li>
             </ul>
-          </article>
+          </div>
         </div>
-
-        <article class="cartao">
-          <h3>Objetivos pessoais e acadêmicos</h3>
-          <ol class="lista-numerada">
-            <li>Concluir o curso Técnico em Informática com bom desempenho.</li>
-            <li>
-              Aprofundar meus conhecimentos em HTML5, CSS3 e JavaScript,
-              construindo projetos próprios.
-            </li>
-            <li>
-              Estudar banco de dados e frameworks modernos de desenvolvimento
-              web.
-            </li>
-            <li>
-              Conseguir minha primeira oportunidade profissional na área de
-              tecnologia.
-            </li>
-          </ol>
-        </article>
       </section>
 
-      <!-- Área profissional -->
-      <section id="profissional" aria-labelledby="titulo-profissional">
-        <h2 id="titulo-profissional">Área profissional</h2>
-        <p class="secao-intro">
-          Conhecimentos técnicos que estou desenvolvendo e a prática profissional
-          que já acumulo.
-        </p>
-
-        <h3 class="subtitulo">Habilidades e conhecimentos</h3>
-
-        <div class="grade-cards">
-          <article class="cartao">
-            <h3>Desenvolvimento web</h3>
-            <p>
-              Criação de páginas com HTML5 semântico, estilização com CSS3
-              (Flexbox, CSS Grid, variáveis e media queries) e interatividade com
-              JavaScript puro.
-            </p>
-            <p class="nivel">Em formação</p>
-          </article>
-
-          <article class="cartao">
-            <h3>Programação em Python</h3>
-            <p>
-              Desenvolvimento de sistemas de console com funções, listas,
-              dicionários, estruturas de repetição e tratamento de exceções.
-            </p>
-            <p class="nivel">Em formação</p>
-          </article>
-
-          <article class="cartao">
-            <h3>Versionamento de código</h3>
-            <p>
-              Uso de Git e GitHub para versionar arquivos, organizar repositórios
-              e publicar páginas estáticas com o GitHub Pages.
-            </p>
-            <p class="nivel">Prática em projetos</p>
-          </article>
-
-          <article class="cartao">
-            <h3>Rotinas administrativas</h3>
-            <p>
-              Organização e conferência de documentos, atendimento ao público,
-              preenchimento de planilhas e uso de ferramentas de escritório.
-            </p>
-            <p class="nivel">Prática profissional</p>
-          </article>
-        </div>
-
-        <h3 class="subtitulo">Experiência e prática profissional</h3>
-
-        <article class="cartao cartao-experiencia">
-          <div class="experiencia-topo">
-            <h3>Jovem Aprendiz em Ocupações Administrativas</h3>
-            <p class="periodo">
-              <time datetime="2025-05">Maio de 2025</time> —
-              <span>previsão de término em fevereiro de 2027</span>
+      <section id="profissional" class="secao" aria-labelledby="titulo-profissional">
+        <div class="secao-cabecalho">
+          <p class="secao-numero"><span>02</span> Competências</p>
+          <div>
+            <h2 id="titulo-profissional">O que eu já sei fazer</h2>
+            <p class="secao-intro">
+              Conhecimentos que venho aplicando em projetos do curso e em
+              estudos próprios, sem frameworks e sem atalhos.
             </p>
           </div>
-          <p class="empresa">
-            VGX Contact Center Norte — Montes Claros/MG · 4 horas diárias
-          </p>
-          <p>
-            Programa de aprendizagem profissional em ocupações administrativas,
-            com formação teórica e prática. Entre as atividades desenvolvidas
-            estão a organização e a conferência de documentos, o apoio a rotinas
-            administrativas, o atendimento a usuários e o registro de
-            informações em sistemas.
-          </p>
-          <ul class="lista-destaque">
-            <li>Organização, classificação e arquivo de documentos</li>
-            <li>Apoio a processos administrativos e atendimento ao público</li>
-            <li>Alimentação de bases de dados e controle de informações</li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- Projetos -->
-      <section id="projetos" aria-labelledby="titulo-projetos">
-        <h2 id="titulo-projetos">Projetos</h2>
-        <p class="secao-intro">
-          Projetos desenvolvidos durante o curso e em estudos próprios.
-        </p>
-
-        <div class="grade-cards">
-          <article class="cartao cartao-projeto">
-            <h3>Portfólio Pessoal e Profissional</h3>
-            <p>
-              Site que você está vendo agora: uma página única, responsiva e
-              semântica, criada do zero com HTML5, CSS3 e JavaScript puro. Inclui
-              navegação por âncoras, cards organizados com CSS Grid e um
-              formulário com validação em JavaScript.
-            </p>
-            <ul class="tags">
-              <li>HTML5</li>
-              <li>CSS3</li>
-              <li>JavaScript</li>
-              <li>GitHub Pages</li>
-            </ul>
-            <p class="projeto-link">
-              <a
-                href="https://github.com/CaimDeLaMancha/meu-portfolio"
-                target="_blank"
-                rel="noopener"
-                >Ver código no GitHub</a
-              >
-            </p>
-          </article>
-
-          <article class="cartao cartao-projeto">
-            <h3>Sistema de Controle de Estoque</h3>
-            <p>
-              Sistema de console em Python para uma loja de informática, com
-              cadastro de produtos, entradas e saídas de estoque, pesquisa por
-              código, exclusão com confirmação e relatórios (produtos em falta,
-              ordenação por preço e valor total do estoque).
-            </p>
-            <ul class="tags">
-              <li>Python 3</li>
-              <li>Funções</li>
-              <li>Listas e dicionários</li>
-              <li>Terminal</li>
-            </ul>
-            <p class="projeto-link">
-              Projeto desenvolvido para a disciplina de programação do curso.
-            </p>
-          </article>
         </div>
-      </section>
 
-      <!-- Formação e trajetória -->
-      <section id="formacao" aria-labelledby="titulo-formacao">
-        <h2 id="titulo-formacao">Formação e trajetória</h2>
-        <p class="secao-intro">
-          Etapas da minha formação e a organização que uso para conciliar estudo
-          e trabalho.
-        </p>
+        <div class="secao-corpo">
+          <div class="grade-cards">
+            <article class="cartao">
+              <p class="cartao-indice"><span>01</span> Front-end</p>
+              <h3>HTML5 e CSS3</h3>
+              <p>
+                Páginas com estrutura semântica, estilos organizados em variáveis,
+                layout com Flexbox e CSS Grid, animações discretas e media queries
+                para telas pequenas.
+              </p>
+            </article>
 
-        <div class="duas-colunas">
-          <article class="cartao">
-            <h3>Trajetória de formação</h3>
-            <ol class="linha-do-tempo">
-              <li>
-                <strong>Ensino Médio</strong>
-                <span>Em andamento</span>
-              </li>
-              <li>
-                <strong>Curso Técnico em Informática — turma INF04N</strong>
-                <span>Em andamento</span>
-              </li>
-              <li>
-                <strong>Programa de Aprendizagem Profissional</strong>
-                <span>Ocupações administrativas · 2025 a 2027</span>
-              </li>
-              <li>
-                <strong>Estudos próprios</strong>
-                <span>HTML5, CSS3, JavaScript e Python</span>
-              </li>
-            </ol>
-          </article>
+            <article class="cartao">
+              <p class="cartao-indice"><span>02</span> Interatividade</p>
+              <h3>JavaScript</h3>
+              <p>
+                Manipulação do DOM, eventos, validação de formulários e feedback
+                imediato ao visitante, sempre sem recarregar a página.
+              </p>
+            </article>
 
-          <article class="cartao">
-            <h3>Rotina semanal de estudos</h3>
+            <article class="cartao">
+              <p class="cartao-indice"><span>03</span> Lógica</p>
+              <h3>Python</h3>
+              <p>
+                Sistemas de console com funções, listas, dicionários, estruturas
+                de repetição e tratamento de exceções.
+              </p>
+            </article>
+
+            <article class="cartao">
+              <p class="cartao-indice"><span>04</span> Versionamento</p>
+              <h3>Git e GitHub</h3>
+              <p>
+                Organização de repositórios, histórico de alterações e publicação
+                de páginas estáticas com o GitHub Pages.
+              </p>
+            </article>
+
+            <article class="cartao">
+              <p class="cartao-indice"><span>05</span> Interface</p>
+              <h3>Design responsivo</h3>
+              <p>
+                Hierarquia tipográfica, contraste, espaçamento e adaptação do
+                layout para celular, tablet e tela cheia.
+              </p>
+            </article>
+
+            <article class="cartao">
+              <p class="cartao-indice"><span>06</span> Rotina</p>
+              <h3>Rotinas administrativas</h3>
+              <p>
+                Organização e conferência de documentos, atendimento ao público e
+                registro de informações em sistemas.
+              </p>
+            </article>
+          </div>
+
+          <div class="bloco-tabela">
+            <h3 class="rotulo">Ferramentas do dia a dia</h3>
             <div class="tabela-container">
               <table>
                 <caption>
-                  Organização pessoal usada para distribuir os estudos na semana
+                  Ferramentas que uso nos estudos e o estágio atual de prática
                 </caption>
                 <thead>
                   <tr>
-                    <th scope="col">Dia</th>
-                    <th scope="col">Horário</th>
-                    <th scope="col">Atividade</th>
+                    <th scope="col">Ferramenta</th>
+                    <th scope="col">Para que uso</th>
+                    <th scope="col">Domínio</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <th scope="row">Segunda e quarta</th>
-                    <td>19h – 21h</td>
-                    <td>HTML5 e CSS3</td>
+                    <th scope="row">VS Code</th>
+                    <td>Edição de código, extensões e Live Server</td>
+                    <td>Uso diário</td>
                   </tr>
                   <tr>
-                    <th scope="row">Terça e quinta</th>
-                    <td>19h – 21h</td>
-                    <td>JavaScript e lógica de programação</td>
+                    <th scope="row">Git e GitHub</th>
+                    <td>Versionamento e publicação no GitHub Pages</td>
+                    <td>Prática em projetos</td>
                   </tr>
                   <tr>
-                    <th scope="row">Sexta</th>
-                    <td>19h – 20h30</td>
-                    <td>Python</td>
+                    <th scope="row">HTML5 e CSS3</th>
+                    <td>Estrutura, estilo e responsividade</td>
+                    <td>Em formação</td>
                   </tr>
                   <tr>
-                    <th scope="row">Sábado</th>
-                    <td>09h – 12h</td>
-                    <td>Projetos práticos e revisão</td>
+                    <th scope="row">JavaScript</th>
+                    <td>Interatividade e validação de formulários</td>
+                    <td>Em formação</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Python</th>
+                    <td>Lógica e sistemas de console</td>
+                    <td>Em formação</td>
                   </tr>
                 </tbody>
               </table>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projetos" class="secao" aria-labelledby="titulo-projetos">
+        <div class="secao-cabecalho">
+          <p class="secao-numero"><span>03</span> Projetos</p>
+          <div>
+            <h2 id="titulo-projetos">Coisas que eu construí</h2>
+            <p class="secao-intro">
+              Projetos desenvolvidos durante o curso e em estudos próprios, com o
+              código disponível para consulta.
+            </p>
+          </div>
+        </div>
+
+        <div class="secao-corpo">
+          <div class="grade-cards grade-projetos">
+            <article class="cartao cartao-projeto">
+              <div class="projeto-topo">
+                <p class="cartao-indice"><span>01</span> 2026</p>
+                <p class="projeto-tipo">Site pessoal</p>
+              </div>
+              <h3>Portfólio Pessoal e Profissional</h3>
+              <p>
+                O site que você está vendo: página única, responsiva e semântica,
+                criada do zero com HTML5, CSS3 e JavaScript puro. Tem navegação por
+                âncoras, cards em CSS Grid, tabela de ferramentas e um formulário
+                com validação no navegador.
+              </p>
+              <ul class="tags">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>GitHub Pages</li>
+              </ul>
+              <p class="projeto-link">
+                <a
+                  href="https://github.com/CaimDeLaMancha/meu-portfolio"
+                  target="_blank"
+                  rel="noopener"
+                  >Ver código no GitHub <span aria-hidden="true">↗</span></a
+                >
+              </p>
+            </article>
+
+            <article class="cartao cartao-projeto">
+              <div class="projeto-topo">
+                <p class="cartao-indice"><span>02</span> 2025</p>
+                <p class="projeto-tipo">Console</p>
+              </div>
+              <h3>Controle de Estoque</h3>
+              <p>
+                Sistema de console em Python para uma loja de informática, com
+                cadastro de produtos, entradas e saídas de estoque, pesquisa por
+                código, exclusão com confirmação e relatórios de produtos em falta
+                e valor total.
+              </p>
+              <ul class="tags">
+                <li>Python 3</li>
+                <li>Funções</li>
+                <li>Listas e dicionários</li>
+                <li>Terminal</li>
+              </ul>
+              <p class="projeto-link projeto-nota">
+                Projeto desenvolvido para a disciplina de programação do curso.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="formacao" class="secao" aria-labelledby="titulo-formacao">
+        <div class="secao-cabecalho">
+          <p class="secao-numero"><span>04</span> Trajetória</p>
+          <div>
+            <h2 id="titulo-formacao">Formação e prática</h2>
+            <p class="secao-intro">
+              As etapas que estou percorrendo entre o curso técnico e o primeiro
+              contato com o mercado de trabalho.
+            </p>
+          </div>
+        </div>
+
+        <div class="secao-corpo duas-colunas">
+          <div class="texto-editorial">
+            <h3 class="rotulo">Linha do tempo</h3>
+            <ol class="linha-do-tempo">
+              <li>
+                <span class="tempo">Etapa 01</span>
+                <strong>Ensino Médio</strong>
+                <span>Em andamento</span>
+              </li>
+              <li>
+                <span class="tempo">Etapa 02</span>
+                <strong>Curso Técnico em Informática — INF04N</strong>
+                <span>Em andamento</span>
+              </li>
+              <li>
+                <span class="tempo">Etapa 03</span>
+                <strong>Programa de Aprendizagem Profissional</strong>
+                <span>Ocupações administrativas · 2025 a 2027</span>
+              </li>
+              <li>
+                <span class="tempo">Etapa 04</span>
+                <strong>Estudos próprios</strong>
+                <span>HTML5, CSS3, JavaScript e Python</span>
+              </li>
+            </ol>
+          </div>
+
+          <article class="cartao cartao-experiencia">
+            <p class="cartao-indice"><span>Atual</span> Experiência</p>
+            <h3>Jovem Aprendiz em Ocupações Administrativas</h3>
+            <p class="periodo">
+              <time datetime="2025-05">Maio de 2025</time> — previsão de término em
+              fevereiro de 2027
+            </p>
+            <p class="empresa">VGX Contact Center Norte · Montes Claros/MG · 4 horas diárias</p>
+            <p>
+              Programa de aprendizagem profissional com formação teórica e prática.
+              Entre as atividades estão a organização e a conferência de documentos,
+              o apoio a rotinas administrativas, o atendimento a usuários e o
+              registro de informações em sistemas.
+            </p>
+            <ul class="lista-destaque">
+              <li>Organização, classificação e arquivo de documentos</li>
+              <li>Apoio a processos administrativos e atendimento ao público</li>
+              <li>Alimentação de bases de dados e controle de informações</li>
+            </ul>
           </article>
         </div>
       </section>
 
-      <!-- Contato -->
-      <section id="contato" aria-labelledby="titulo-contato">
-        <h2 id="titulo-contato">Contato</h2>
-        <p class="secao-intro">
-          Quer conversar sobre um projeto, trocar ideia sobre tecnologia ou
-          deixar uma sugestão? Escreva abaixo.
-        </p>
+      <section id="contato" class="secao secao-contato" aria-labelledby="titulo-contato">
+        <div class="secao-cabecalho">
+          <p class="secao-numero"><span>05</span> Contato</p>
+          <div>
+            <h2 id="titulo-contato">Vamos conversar</h2>
+            <p class="secao-intro">
+              Quer trocar ideia sobre tecnologia, sugerir uma melhoria ou falar
+              sobre uma oportunidade? Escreva abaixo.
+            </p>
+          </div>
+        </div>
 
-        <div class="duas-colunas contato-colunas">
-          <article class="cartao">
+        <div class="secao-corpo contato-grade">
+          <div class="contato-info">
+            <p class="destaque">
+              Estou aberto a conversas sobre estágio, projetos e aprendizado.
+            </p>
+            <ul class="lista-contato">
+              <li>
+                <span class="rotulo">GitHub</span>
+                <a
+                  href="https://github.com/CaimDeLaMancha"
+                  target="_blank"
+                  rel="noopener"
+                  >github.com/CaimDeLaMancha <span aria-hidden="true">↗</span></a
+                >
+              </li>
+              <li>
+                <span class="rotulo">Localização</span>
+                <span>Montes Claros — Minas Gerais, Brasil</span>
+              </li>
+              <li>
+                <span class="rotulo">Curso</span>
+                <span>Técnico em Informática — turma INF04N</span>
+              </li>
+            </ul>
+            <p class="aviso-formulario">
+              O formulário valida os campos no navegador com JavaScript. Ele não
+              envia e-mails nem grava mensagens em um servidor.
+            </p>
+          </div>
+
+          <article class="cartao cartao-formulario">
             <h3>Envie uma mensagem</h3>
 
             <form id="form-contato" novalidate>
@@ -383,54 +505,28 @@
 
               <p id="mensagem-retorno" role="status" aria-live="polite"></p>
             </form>
-
-            <p class="aviso-formulario">
-              Este formulário faz a validação dos campos no navegador com
-              JavaScript. Ele não envia e-mails nem grava mensagens em um
-              servidor.
-            </p>
-          </article>
-
-          <article class="cartao">
-            <h3>Outros canais</h3>
-            <ul class="lista-contato">
-              <li>
-                <strong>GitHub</strong>
-                <a
-                  href="https://github.com/CaimDeLaMancha"
-                  target="_blank"
-                  rel="noopener"
-                  >github.com/CaimDeLaMancha</a
-                >
-              </li>
-              <li>
-                <strong>Localização</strong>
-                <span>Montes Claros — Minas Gerais, Brasil</span>
-              </li>
-              <li>
-                <strong>Curso</strong>
-                <span>Técnico em Informática — turma INF04N</span>
-              </li>
-            </ul>
           </article>
         </div>
       </section>
     </main>
 
-    <!-- Rodapé -->
     <footer>
       <div class="footer-conteudo">
-        <p>
-          &copy; <span id="ano-atual">2026</span> Caio Miguel Dias Pereira.
-          Todos os direitos reservados.
-        </p>
-        <p class="footer-tecnologias">
-          Desenvolvido com HTML5, CSS3 e JavaScript puro.
-        </p>
-        <p class="footer-links">
-          <a href="https://github.com/CaimDeLaMancha" target="_blank" rel="noopener">GitHub</a>
-          <a href="#inicio">Voltar ao topo</a>
-        </p>
+        <p class="footer-marca" aria-hidden="true">Caio Miguel</p>
+
+        <div class="footer-linha">
+          <p>
+            &copy; <span id="ano-atual">2026</span> Caio Miguel Dias Pereira
+          </p>
+          <p class="footer-tecnologias">HTML5 · CSS3 · JavaScript</p>
+          <p class="footer-hora">
+            Montes Claros <span id="hora-local">--:--</span>
+          </p>
+          <p class="footer-links">
+            <a href="https://github.com/CaimDeLaMancha" target="_blank" rel="noopener">GitHub</a>
+            <a href="#inicio">Voltar ao topo ↑</a>
+          </p>
+        </div>
       </div>
     </footer>
 

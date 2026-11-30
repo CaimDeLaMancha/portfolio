@@ -1,0 +1,139 @@
+{
+  "desktop": {
+    "overflow": 0,
+    "h1_font": "\"Big Shoulders Display\", \"Arial Narrow\", sans-serif",
+    "h1_size": "144px",
+    "h1_peso": "800",
+    "h1_rect": {
+      "x": 194,
+      "y": 192,
+      "w": 1052,
+      "h": 230
+    },
+    "main_rect": {
+      "x": 170,
+      "y": 61,
+      "w": 1100,
+      "h": 5295
+    },
+    "nav_rect": {
+      "x": 807,
+      "y": 18,
+      "w": 561,
+      "h": 25
+    },
+    "nav_altura": 25,
+    "status_visivel": "flex",
+    "retrato_rect": {
+      "x": 935,
+      "y": 462,
+      "w": 180,
+      "h": 180
+    },
+    "grid_colunas": "337.328px 337.328px 337.344px",
+    "cards": 10,
+    "artigos": 10,
+    "tabela_visivel": {
+      "x": 195,
+      "y": 2453,
+      "w": 1050,
+      "h": 314
+    },
+    "fonte_display_ok": true,
+    "fonte_texto_ok": true,
+    "fonte_mono_ok": true
+  },
+  "form_vazio": {
+    "texto": "Por favor, preencha seu nome, e-mail e mensagem corretamente.",
+    "classe": "erro",
+    "nome": "",
+    "email": "",
+    "mensagem": ""
+  },
+  "form_email_invalido": {
+    "texto": "Informe um e-mail válido, como nome@exemplo.com.",
+    "classe": "erro",
+    "nome": "Maria Silva",
+    "email": "email-invalido",
+    "mensagem": "Mensagem de teste"
+  },
+  "foco_email": "email",
+  "form_valido": {
+    "texto": "Obrigado pelo contato, Maria Silva! Sua mensagem foi registrada com sucesso.",
+    "classe": "sucesso",
+    "nome": "",
+    "email": "",
+    "mensagem": ""
+  },
+  "nao_recarregou": true,
+  "largura_1280": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none",
+    "status": "flex",
+    "largura": 1280
+  },
+  "largura_1024": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none",
+    "status": "none",
+    "largura": 1024
+  },
+  "largura_900": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none",
+    "status": "none",
+    "largura": 900
+  },
+  "largura_820": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none",
+    "status": "none",
+    "largura": 820
+  },
+  "largura_768": {
+    "overflow": 0,
+    "nav_altura": 0,
+    "menu_botao": "flex",
+    "status": "none",
+    "largura": 768,
+    "menu_aberto_overflow": true,
+    "menu_aberto_nav_altura": 257,
+    "menu_aberto_visivel": "visible",
+    "menu_aberto_seta": "true",
+    "menu_fechado_altura": 0
+  },
+  "largura_360": {
+    "overflow": 0,
+    "nav_altura": 0,
+    "menu_botao": "flex",
+    "status": "none",
+    "largura": 360,
+    "menu_aberto_overflow": true,
+    "menu_aberto_nav_altura": 257,
+    "menu_aberto_visivel": "visible",
+    "menu_aberto_seta": "true",
+    "menu_fechado_altura": 0
+  },
+  "mobile": {
+    "overflow": 0,
+    "h1_size": "57.6px",
+    "h1_rect": {
+      "x": 20,
+      "w": 350
+    },
+    "colunas_hero": "350px",
+    "colunas_cards": "350px",
+    "retrato": {
+      "w": 350,
+      "h": 350
+    },
+    "tabela_rolagem": false,
+    "altura_total": 8454
+  },
+  "console": [],
+  "data": "2026-11-30 19:58:01"
+}
