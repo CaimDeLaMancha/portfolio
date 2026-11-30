@@ -19,20 +19,21 @@ https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fcaimdelamancha.g
 
 Resultados:
 - HTML: 0 erros e 0 avisos no W3C Markup Validator.
-- CSS: 0 erros e 4 alertas informativos sobre variáveis CSS
-  ("Due to their dynamic nature, CSS variables are currently not statically checked").
-  Os alertas são inerentes ao uso de variáveis CSS, que é exigido na atividade.
-- Responsividade testada em 1440px, 768px e 390px, sem rolagem horizontal.
+- CSS: 0 erros no W3C CSS Validator. Restam apenas 38 alertas automáticos
+  sobre variáveis CSS ("Due to their dynamic nature, CSS variables are currently
+  not statically checked"), inerentes ao uso de variáveis exigido na atividade.
+- Responsividade testada em 1440px, 1024px, 768px, 390px e 360px, sem rolagem horizontal.
 - Formulário testado nos cenários de campos vazios, e-mail inválido e envio válido,
   sem recarregar a página e sem erros no console.
 
 Comprovações:
-- 01-wireframe.png — wireframe da estrutura planejada.
+- 01-wireframe.png — wireframe da estrutura planejada (versão escura/editorial).
 - 02-html-validator.png — resultado do validador HTML.
 - 03-css-validator.png — resultado do validador CSS.
-- 04-site-desktop.png — site publicado em tela cheia.
-- 05-site-mobile.png — site publicado em modo celular.
+- 04-site-desktop.png — site publicado em tela cheia (1440px).
+- 05-site-mobile.png — site publicado em modo celular (390px).
 - 06-formulario-sucesso.png — mensagem de sucesso do formulário.
 - validacao-html.json / validacao-css.json — validação dos arquivos locais.
 - validacao-html-publicado.json / validacao-css-publicado.json — validação do site publicado.
 - resultados-publicado.json — testes funcionais e responsivos no site publicado.
+- resultados-local.json — testes locais de layout (1440px, 1024px, 768px, 390px).

@@ -66,7 +66,7 @@ Não há dependências, instalação ou etapa de build. O site é 100% estático
 - Layout com Flexbox e CSS Grid, variáveis CSS, reset global e media query para telas de até 768px.
 - Acessibilidade: link "pular para o conteúdo", foco visível, `aria-labelledby`, `aria-live`, `role="status"` e menu com `aria-expanded`.
 - HTML validado no W3C Markup Validator sem erros ou avisos.
-- CSS validado no W3C CSS Validator sem erros. Restam 4 alertas informativos do próprio validador sobre variáveis CSS ("not statically checked"), inerentes ao uso de variáveis exigido na atividade.
+- CSS validado no W3C CSS Validator sem erros. Restam 38 alertas informativos do próprio validador sobre variáveis CSS ("not statically checked"), inerentes ao uso de variáveis exigido na atividade.
 
 ## Validação
 

@@ -2,16 +2,27 @@
   "desktop": {
     "titulo": "Caio Miguel | Portfólio Pessoal e Profissional",
     "h1": 1,
+    "h2": 5,
+    "h3": 13,
     "secoes": 6,
-    "artigos": 14,
+    "artigos": 10,
     "listas_ul": 6,
-    "listas_ol": 2,
+    "listas_ol": 1,
     "tabelas": 1,
     "formularios": 1,
+    "cards": 10,
     "imagens_ok": true,
+    "imagens_sem_alt": 0,
     "links_internos_ok": true,
+    "ids_duplicados": [],
     "sem_rolagem_horizontal": true,
-    "fonte_corpo": "Inter, sans-serif"
+    "fontes": {
+      "display": true,
+      "texto": true,
+      "mono": true
+    },
+    "tamanho_h1": "144px",
+    "menu_altura": 25
   },
   "form_vazio": {
     "texto": "Por favor, preencha seu nome, e-mail e mensagem corretamente.",
@@ -36,21 +47,73 @@
     "mensagem": ""
   },
   "nao_recarregou": true,
-  "tablet_768": {
-    "sem_rolagem_horizontal": true,
-    "menu_vertical": "column",
-    "colunas_hero": "678px"
+  "largura_1280": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none"
+  },
+  "largura_1024": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none"
+  },
+  "largura_900": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none"
+  },
+  "largura_820": {
+    "overflow": 0,
+    "nav_altura": 25,
+    "menu_botao": "none"
+  },
+  "largura_768": {
+    "overflow": 0,
+    "nav_altura": 0,
+    "menu_botao": "flex",
+    "menu_aberto": "true",
+    "menu_aberto_altura": 257,
+    "menu_aberto_overflow": true,
+    "menu_aberto_visivel": "visible",
+    "menu_fechado_altura": 0
+  },
+  "largura_390": {
+    "overflow": 0,
+    "nav_altura": 0,
+    "menu_botao": "flex",
+    "menu_aberto": "true",
+    "menu_aberto_altura": 257,
+    "menu_aberto_overflow": true,
+    "menu_aberto_visivel": "visible",
+    "menu_fechado_altura": 0
+  },
+  "largura_360": {
+    "overflow": 0,
+    "nav_altura": 0,
+    "menu_botao": "flex",
+    "menu_aberto": "true",
+    "menu_aberto_altura": 257,
+    "menu_aberto_overflow": true,
+    "menu_aberto_visivel": "visible",
+    "menu_fechado_altura": 0
   },
   "mobile_390": {
-    "sem_rolagem_horizontal": true,
-    "menu_vertical": "column",
-    "colunas_hero": "300px",
-    "largura_main": 390,
-    "largura_viewport": 390
+    "overflow": 0,
+    "colunas_hero": "350px",
+    "colunas_cards": "350px",
+    "tamanho_h1": "57.6px",
+    "retrato": {
+      "w": 180,
+      "h": 180
+    },
+    "tabela_com_rolagem_propria": false
   },
-  "validador_html": "captura por URL indisponível (desafio anti-robô): Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"text=Document checking completed\") to be visible\n",
-  "validador_css": " Serviço de validação de CSS do W3C\n\nResultados da validação CSS do W3C para https://caimdelamancha.github.io/meu-portfolio/css/style.css (CSS nível 3 + SVG)\n\nIr para: Alertas (4) CSS validada\nResultados da validação CSS do W3C para https://caimdelamancha.github.io/meu-portfolio/css/style.css (CSS n",
   "erros_console": [],
+  "capturas": [
+    "04-site-desktop.png",
+    "06-formulario-sucesso.png",
+    "05-site-mobile.png"
+  ],
   "url": "https://caimdelamancha.github.io/meu-portfolio/",
-  "data": "2026-11-30 19:21:09"
+  "data": "2026-11-30 20:32:29"
 }
