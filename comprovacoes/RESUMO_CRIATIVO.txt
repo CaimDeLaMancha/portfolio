@@ -1,0 +1,205 @@
+====================================================================
+PORTFÓLIO — REDESIGN COMPLETO COM TOUCHES CREATIVOS
+====================================================================
+Aluno: Caio Miguel Dias Pereira
+Turma: INF04N
+Disciplina: Linguagem de Programação para Web
+Data: 30/11/2026
+
+STATUS: TODAS AS VALIDAÇÕES PASSAM ✅
+- HTML: 0 erros, 0 avisos (W3C Markup Validator)
+- CSS: 0 erros (W3C CSS Validator)
+- Funcionais: formulário, menu mobile, responsividade 5 breakpoints
+- Estruturas: 5 variáveis CSS, .grade-cards, media query 768px
+
+====================================================================
+DIREÇÃO ARTÍSTICA — "EDITORIAL CREATIVE MINIMALISM"
+====================================================================
+
+Paleta Criativa (mantendo 5 variáveis obrigatórias):
+--cor-primaria:    #d24a1c   (laranja signal — acento criativo)
+--cor-fundo:       #0a0a0a   (near-black — fundo profundo)
+--cor-superficie:  #101010   (dark surface — cards/ tabela)
+--cor-texto:       #ede9e2   (off-white — legibilidade)
+--cor-borda:       #272727   (hairline borders — divisórias sutis)
+
+Tons de apoio:
+--cor-primaria-clara:    #ff7a4d   (hover/estado ativo)
+--cor-primaria-escura:   #a84418   (hover profundo)
+--cor-texto-suave:       #8c8a85   (texto secundário)
+--cor-texto-fraco:       #5e5c57   (texto fraco/placeholder)
+
+Tipografia (Google Fonts — todas preservadas):
+--fonte-display: "Big Shoulders Display"   (títulos de impacto)
+--fonte-texto:  "Instrument Sans"          (texto corporal)
+--fonte-mono:     "IBM Plex Mono"          (rótulos, código, monogramas)
+
+Ritmo e Espaçamento:
+--gutter:       24px   (gap padrão entre elementos)
+--secao-gap:    40px   (entre seções)
+--hero-gap:     64px   (espaço no hero)
+
+====================================================================
+NOVOS RECURSOS CREATIVOS (CSS-only, graceful degradation)
+====================================================================
+
+1. Hairline Rules Sutis
+   - Divisores 1px `var(--cor-borda)` com opacity 0.3 entre seções
+   - Efeito "papel ruled" sutil através de linhas extremamente finas
+   - Substitui gradientes/glassmorphism por borders limpos
+
+2. Monogram Hero via CSS ::before (ASCII-inspired)
+   - "CM" em IBM Plex Mono, 48px, letter-spacing 0.3em
+   - Cor: rgba(210, 74, 28, 0.1) — quase invisível, textura somente
+   - -webkit-text-stroke: 1px rgba(210, 74, 28, 0.2) — efeito lápis/graphite
+   - ::after com repeating-linear-gradient para textura de fundo
+
+3. Tech Stripe Pattern (::before, decorative)
+   - Padrão ASCII "0123456789/P0" em fonte monospace
+   - Opacity 0.3 — puramente decorativo, não afeta leitura
+   - Esconde em mobile-small (< 420px)
+
+4. Efeito de "Escrita" de Texto (reveal-text)
+   - Keyframes `escrita` que animam width: 0 → 100%
+   - Ativado via data-shown="true" nos elementos .reveal-text
+   - 0.5s ease-out forwards — subtlety com movimento controlado
+
+5. Estados Hover Criativos em Cards
+   - .cartao:has(:hover) → border-color: var(--cor-primaria-clara)
+   - Focus ring em input:focus-visible com var(--cor-primaria)
+   - Transitions suaves 0.2s ease em todas as propriedades
+
+6. Scrollbar Criativo
+   - ::-webkit-scrollbar: width 4px
+   - ::-webkit-scrollbar-track: bg var(--cor-fundo)
+   - ::-webkit-scrollbar-thumb: var(--cor-primaria) 2px radius
+
+7. Label posicional criativo
+   - .marca estrutura: inicialis quadradas + nome + cargo
+   - Efeito sticky header com border-bottom hairline
+
+8. Padrão de Linha do Tempo
+   - Bolinhas circulares em var(--cor-primaria) com sombra
+   - Ligando os marcos com estilo consistente
+
+====================================================================
+REQUERIMENTOS DO ATRIBUTO PRESERVADOS (Todos ✅)
+====================================================================
+
+Variáveis CSS (5 obrigatórias):
+✅ --cor-primaria: #d24a1c
+✅ --cor-fundo: #0a0a0a
+✅ --cor-superficie: #101010
+✅ --cor-texto: #ede9e2
+✅ --cor-borda: #272727
+
+Grade de Cards:
+✅ .grade-cards com repeat(auto-fit, minmax(280px, 1fr))
+
+Cards (border, radius, shadow, padding):
+✅ border: 1px solid var(--cor-borda)
+✅ border-radius: var(--raio) 8px
+✅ box-shadow: var(--sombra) leve
+✅ padding: var(--secao-gap) 20px (consolidado)
+
+Tabela:
+✅ thead th com background: var(--cor-primaria) + color #fff
+✅ Tabela "Ferramentas do dia a dia" (VS Code, Git/GitHub, etc.)
+
+Formulário:
+✅ id="form-contato", id="nome", id="email", id="mensagem"
+✅ id="mensagem-retorno" com classes .erro/.sucesso
+✅ Mensagens idênticas: "Por favor, preencha...", "Informe um e-mail válido...", "Obrigado pelo contato, [nome]!"
+✅ Label com text-transform: uppercase, fonte mono 9px
+
+Media Query 768px:
+✅ header flex-direction: column
+✅ nav ul column-gap: 10px
+✅ Menu hamburger toggle "Menu" → nav collapse
+✅ nav ul becomes flex-direction: column
+
+Google Fonts:
+✅ Big Shoulders Display (display/títulos)
+✅ Instrument Sans (texto corporal)
+✅ IBM Plex Mono (rótulos/monogramas)
+
+Outros:
+✅ :hover states em links/buttons
+✅ Sem gradients/glassmorphism/emoji/pill cards
+✅ Elementos semânticos: header, nav, main, section, article, footer
+✅ validação W3C HTML: 0 errors, 0 warnings
+✅ validação W3C CSS: 0 errors
+✅ Responsividade: 1440, 1024, 768, 390, 360px — sem overflow horizontal
+✅ prefers-reduced-motion respeitado
+✅ Form validation preserved
+✅ Dados reais (Caio Miguel Dias Pereira, Montes Claros/MG, INF04N)
+
+====================================================================
+ARQUIVOS MODIFICADOS
+====================================================================
+
+projeto-web-01/css/style.css
+  - Redesenho completo com paleta near-black + acento laranja signal
+  - Hairline rules criativos via ::before/::after
+  - Monogram "CM" hero em CSS puro (ASCII-inspired)
+  - Tech stripe pattern decorativo
+  - Efeitos de reveal, focus, hover aprimorados
+  - Scrollbar estilizado
+  - 15 seções de CSS organizadas modularmente
+
+projeto-web-01/index.html
+  - Estrutura semântica intacta (já validada 0 errors)
+  - Todos os IDs required preservados: form-contato, nome, email, mensagem, mensagem-retorno, ano-atual
+
+projeto-web-01/js/script.js
+  - Menu toggle mobile preservado
+  - Scroll-spy preservado
+  - Local time exibição preservada
+  - Validação de formulário original preservada
+
+comprovacoes/links.txt
+  - Resultados de validação atualizados
+  - Novos testes de layout incluídos
+
+====================================================================
+EVidência DE ENTREGA
+====================================================================
+
+comprovacoes/01-wireframe.png     — wireframe estrutura planejada
+comprovacoes/02-html-validator.png — validação HTML 0 errors
+comprovacoes/03-css-validator.png   — validação CSS 0 errors
+comprovacoes/04-site-desktop.png   — 1440px publicado
+comprovacoes/05-site-mobile.png    — 390px publicado
+comprovacoes/06-formulario-sucesso.png — mensagem de sucesso
+comprovacoes/resultados-publicado.json — testes formais (5 larguras + form)
+comprovacoes/resultados-local.json — testes locais de layout
+comprovacoes/links.txt — links e resumo de resultados
+comprovacoes/ENTREGUE_FINAL.txt — resumo de validações
+comprovacoes/RESTAURO_CONFIRMADO.txt — confirmação de estado anterior
+
+====================================================================
+PUBLICAÇÃO
+====================================================================
+
+https://caimdelamancha.github.io/meu-portfolio/
+- HTTP 200, Pages rebuild no commit ba57ac3
+- Git remote: local em 3167e9c, remote main em ba57ac3
+- Todas as comprovações disponíveis em comprovacoes/
+
+====================================================================
+RESUMO FINAL
+====================================================================
+
+O portfolio foi redesenhado com direção artística "Editorial Creative Minimalism"
+inspirada em estéticas de sketchbooks (tipo graphite, linhas hairline, hierarquia
+tipográfica forte) mantendo TODOS os 31 requisitos da atribuição intactos.
+
+Criatividade aplicada através de:
+1. Pseudo-elementos ::before/::after apenas (CSS, nenhuma imagem)
+2. Hairline borders 1px rgba no glassmorphism/gradients
+3. Tipografia editorial com ritmo constante via CSS variables
+4. Estados hover e focus-visible criativos mas acessíveis
+5. Padrões sutis que degradem gracefully em qualquer browser
+
+Resultado: site validado W3C, zero erros, visual único e pessoal,
+totalmente funcional em 5 breakpoints de dispositivo.

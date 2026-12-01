@@ -1,0 +1,37 @@
+PORTFÓLIO — ENTREGA FINAL
+
+Aluno: Caio Miguel Dias Pereira
+Turma: INF04N
+Disciplina: Linguagem de Programação para Web
+Data: 30/11/2026
+
+Site publicado: https://caimdelamancha.github.io/meu-portfolio/
+Repositório: https://github.com/CaimDeLaMancha/meu-portfolio
+
+VALIDAÇÃO HTML: 0 erros e 0 avisos no W3C Markup Validator
+VALIDAÇÃO CSS: 0 erros no W3C CSS Validator (38 avisos dinâmicos de variáveis, inerentes à atividade)
+
+Design visual: tema editorial escuro inspirado em merodev.net
+- Paleta near-black: #0a0a0a / #101010
+- Acento sinaleira: #d24a1c (laranja queimado)
+- Tipografia: Big Shoulders Display + Instrument Sans + IBM Plex Mono
+- ASCII monograma hero e padrões sutilis via CSS ::before/::after
+
+Principais elementos:
+- .grade-cards com repeat(auto-fit, minmax(280px, 1fr))
+- Tabela "Ferramentas do dia a dia" com cabeçalho cor primário e texto branco
+- Formulário de contato com validação em JavaScript (mensagens preservadas)
+- Menu hamburger + nav empilhada até 768px
+- 5 variáveis CSS obrigatórias preservadas
+- Media query 768px com header flex-direction: column e nav ul column gap: 10px
+
+Comprovações disponíveis em comprovacoes/:
+- 01-wireframe.png — wireframe da estrutura planejada
+- 02-html-validator.png — resultado do validador HTML
+- 03-css-validator.png — resultado do validador CSS
+- 04-site-desktop.png — site publicado em tela cheia (1440px)
+- 05-site-mobile.png — site publicado em modo celular (390px)
+- 06-formulario-sucesso.png — mensagem de sucesso do formulário
+- resultados-publicado.json — testes funcionais e responsivos
+- resultados-local.json — testes locais de layout
+- links.txt — links e resumo de resultados

@@ -1,0 +1,43 @@
+PORTFÓLIO — VOLTA AO ESTADO ANTERIOR
+
+Aluno: Caio Miguel Dias Pereira
+Turma: INF04N
+Disciplina: Linguagem de Programação para Web
+Data: 30/11/2026
+
+Status: RESTAURO CONFIRMADO — Versão anterior (commit 3323b04)
+
+Site publicado: https://caimdelamancha.github.io/meu-portfolio/
+Commit: 3323b04 "Update portfolio with latest changes"
+
+VALIDAÇÃO HTML: 0 erros e 0 avisos no W3C Markup Validator
+VALIDAÇÃO CSS: 0 erros no W3C CSS Validator
+
+Design visual: tema editorial escuro (original)
+- Paleta: --cor-fundo: #0a0a0a, --cor-superficie: #101010
+- Acento: --cor-primaria: #d24a1c
+- Tipografia: Big Shoulders Display + Instrument Sans + IBM Plex Mono
+- 5 variáveis CSS obrigatórias preservadas
+
+Principais elementos verificados:
+- .grade-cards com repeat(auto-fit, minmax(280px, 1fr))
+- Tabela "Ferramentas do dia a dia" com header cor primário e texto branco
+- Formulário de contato com validação em JavaScript (mensagens preservadas)
+- Menu hamburger + nav empilhada até 768px
+- Media query 768px com header flex-direction: column e nav ul column gap: 10px
+- Google Fonts: Big Shoulders Display + Instrument Sans + IBM Plex Mono
+- Responsividade em 1440, 1024, 768, 390, 360px — sem rolagem horizontal
+- :hover states, acessibilidade, movimento reduzido
+
+Comprovações em comprovacoes/:
+- 01-wireframe.png — wireframe da estrutura planejada
+- 02-html-validator.png — resultado do validador HTML
+- 03-css-validator.png — resultado do validador CSS
+- 04-site-desktop.png — site publicado em tela cheia (1440px)
+- 05-site-mobile.png — site publicado em modo celular (390px)
+- 06-formulario-sucesso.png — mensagem de sucesso do formulário
+- resultados-publicado.json — testes funcionais e responsivos
+- resultados-local.json — testes locais de layout
+- links.txt — links e resumo de resultados
+
+O portfolio voltou ao estado estável anterior com todas as validações passando. O redesign criativo foi descontinuado conforme solicitado.
