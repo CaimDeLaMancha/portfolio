@@ -1,9 +1,21 @@
-/* ====================================================================
-   PORTFÓLIO PESSOAL E PROFISSIONAL — CSS Criativo e Editorial
+/* =====================================================================
+   PORTFÓLIO PESSOAL E PROFISSIONAL
    Arquivo: css/style.css
-   Ideia: Hairline rules, tipografia editorial, revelações sutis,
-   paleta contida com acento criativo — tudo validado W3C.
-   ==================================================================== */
+   Sumário:
+     1. Variáveis e reset
+     2. Estilos base
+     3. Cabeçalho e navegação
+     4. Apresentação (hero)
+     5. Faixa de tecnologias
+     6. Seções e títulos
+     7. Cards e grades
+     8. Tabela
+     9. Linha do tempo e experiência
+    10. Contato e formulário
+    11. Rodapé
+    12. Responsividade (até 768px)
+    13. Movimento reduzido
+   ===================================================================== */
 
 /* ---------- 1. Variáveis e reset ---------- */
 
@@ -15,12 +27,12 @@
   --cor-texto: #ede9e2;           /* Cor principal dos textos */
   --cor-borda: #272727;           /* Linhas e bordas suaves */
 
-  /* Criativo: tons de apoio à identidade visual */
+  /* Apoio à identidade visual */
   --cor-primaria-clara: #ff7a4d;
-  --cor-primaria-escura: #a84418;
-  --cor-texto-suave: #8c8a85;
-  --cor-texto-fraco: #5e5c57;
-  --sombra: 0 2px 4px rgba(0, 0, 0, 0.03);
+  --cor-primaria-escura: #ab370f;
+  --cor-texto-suave: #9b978f;
+  --cor-texto-fraco: #6b6862;
+  --sombra: 0 4px 6px rgba(0, 0, 0, 0.05);
   --raio: 8px;
 
   /* Tipografia */
@@ -28,21 +40,18 @@
   --fonte-texto: "Instrument Sans", "Inter", sans-serif;
   --fonte-mono: "IBM Plex Mono", ui-monospace, "Courier New", monospace;
 
-  /* Ritmo e medidas */
+  /* Medidas */
   --largura: 1100px;
   --espaco-lateral: 24px;
-  --gutter: 24px;
-  --secao-gap: 40px;
-  --hero-gap: 64px;
 }
-
-/* ---------- 2. Estilos base ---------- */
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
+
+/* ---------- 2. Estilos base ---------- */
 
 html {
   scroll-behavior: smooth;
@@ -60,7 +69,9 @@ body {
   overflow-x: hidden;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
   font-weight: 600;
   line-height: 1.2;
   color: var(--cor-texto);
@@ -99,8 +110,7 @@ img {
   outline-offset: 3px;
 }
 
-/* ---------- 3. Acessibilidade ---------- */
-
+/* Atalho de acessibilidade para quem navega por teclado */
 .pular-link {
   position: absolute;
   left: -9999px;
@@ -119,37 +129,7 @@ img {
   left: 0;
 }
 
-/* ---------- 4. Hairline rules e divisores ---------- */
-
-/* Reglas de cabelo sutis que separam seções */
-.secao {
-  padding: var(--secao-gap) 0;
-  border-top: 1px solid var(--cor-borda);
-  border-bottom: 1px solid var(--cor-borda);
-  scroll-margin-top: 84px;
-}
-
-/* Divisores de seção com padrão hairline */
-.secao .divisor {
-  width: 100%;
-  height: 1px;
-  background: var(--cor-borda);
-  margin: var(--secao-gap) 0;
-  opacity: 0.3;
-}
-
-/* Label criativo acima de sections */
-.secao .rotulo {
-  margin: 0 0 var(--secao-gap);
-  font-family: var(--fonte-mono);
-  font-size: 10px;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: var(--cor-texto-suave);
-}
-
-/* ---------- 4. Cabeçalho e navegação ---------- */
+/* ---------- 3. Cabeçalho e navegação ---------- */
 
 .topo {
   position: sticky;
@@ -158,8 +138,8 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--gutter);
-  padding: var(--gutter) 5vw;
+  gap: 24px;
+  padding: 14px 5vw;
   background-color: var(--cor-fundo);
   border-bottom: 1px solid var(--cor-borda);
 }
@@ -167,14 +147,17 @@ img {
 .topo-barra {
   display: flex;
   align-items: center;
-  gap: var(--gutter);
+  gap: 28px;
 }
 
 .marca {
   display: flex;
   align-items: center;
   gap: 12px;
-  align-self: center;
+}
+
+.marca:hover {
+  color: var(--cor-texto);
 }
 
 .marca-iniciais {
@@ -188,14 +171,12 @@ img {
   font-size: 11px;
   letter-spacing: 0.04em;
   color: var(--cor-texto);
-  flex-shrink: 0;
 }
 
 .marca-texto {
   display: flex;
   flex-direction: column;
   line-height: 1.1;
-  flex-shrink: 0;
 }
 
 .marca-nome {
@@ -235,7 +216,7 @@ img {
 
 .menu-toggle {
   display: none;
-  padding: var(--gutter) 12px;
+  padding: 8px 12px;
   background: transparent;
   border: 1px solid var(--cor-borda);
   border-radius: 2px;
@@ -280,7 +261,7 @@ nav a[aria-current="location"] span {
   color: var(--cor-primaria-clara);
 }
 
-/* ---------- 5. Apresentação (hero) ---------- */
+/* ---------- 4. Apresentação (hero) ---------- */
 
 main {
   max-width: var(--largura);
@@ -289,64 +270,17 @@ main {
 }
 
 .hero {
-  position: relative;
-  min-height: 400px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  padding: var(--hero-gap) 0;
-}
-
-.hero::before {
-  content: "CM";
-  position: absolute;
-  top: 24px;
-  left: 24px;
-  font-family: var(--fonte-mono);
-  font-size: 48px;
-  letter-spacing: 0.3em;
-  color: rgba(210, 74, 28, 0.1);
-  line-height: 1;
-  white-space: pre;
-  pointer-events: none;
-  user-select: none;
-  -webkit-text-stroke: 1px rgba(210, 74, 28, 0.2);
-  z-index: 0;
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  height: 60px;
-  background: repeating-linear-gradient(
-    90deg,
-    rgba(210, 74, 28, 0.03),
-    rgba(210, 74, 28, 0.03) 2px,
-    rgba(210, 74, 28, 0.01) 4px,
-    rgba(210, 74, 28, 0.01) 6px
-  );
-  pointer-events: none;
-  z-index: 0;
+  padding: 56px 0 32px;
 }
 
 .hero-topo {
-  position: relative;
-  z-index: 1;
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: var(--gutter);
-  padding-bottom: var(--gutter);
+  gap: 8px 24px;
+  padding-bottom: 18px;
   border-bottom: 1px solid var(--cor-borda);
-  width: 100%;
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 var(--espaco-lateral);
 }
 
 .etiqueta,
@@ -364,16 +298,13 @@ main {
 }
 
 .hero-nome {
-  margin: var(--secao-gap) 0 var(--secao-gap);
+  margin: 40px 0 40px;
   font-family: var(--fonte-display);
   font-size: clamp(3.6rem, 12vw, 9rem);
   font-weight: 800;
   line-height: 0.8;
   letter-spacing: -0.015em;
   text-transform: uppercase;
-  position: relative;
-  z-index: 1;
-  max-width: 60ch;
 }
 
 .hero-nome span {
@@ -388,12 +319,8 @@ main {
 .hero-base {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 340px;
-  gap: var(--gutter);
+  gap: 56px;
   align-items: start;
-  width: 100%;
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 0 var(--espaco-lateral);
 }
 
 .hero-funcao {
@@ -415,11 +342,9 @@ main {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: var(--gutter);
-  margin-top: var(--gutter);
+  gap: 24px;
+  margin-top: 28px;
 }
-
-/* ---------- 6. Botões com estilo criativo ---------- */
 
 .botao,
 button {
@@ -427,10 +352,10 @@ button {
   align-items: center;
   justify-content: center;
   gap: 10px;
-  padding: var(--gutter) 24px;
+  padding: 12px 24px;
   background: var(--cor-primaria);
   border: 1px solid var(--cor-primaria);
-  border-radius: var(--raio);
+  border-radius: 6px;
   color: #ffffff;
   font-family: var(--fonte-mono);
   font-size: 11px;
@@ -477,11 +402,9 @@ button:hover {
 
 .hero-lateral {
   display: grid;
-  gap: var(--gutter);
-  padding-left: var(--gutter);
+  gap: 26px;
+  padding-left: 28px;
   border-left: 1px solid var(--cor-borda);
-  align-self: start;
-  max-width: 340px;
 }
 
 .retrato {
@@ -493,7 +416,7 @@ button:hover {
   height: 180px;
   object-fit: cover;
   border: 1px solid var(--cor-borda);
-  border-radius: var(--raio);
+  border-radius: 12px;
   filter: grayscale(1) contrast(1.05);
 }
 
@@ -526,8 +449,8 @@ button:hover {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: var(--gutter);
-  padding: var(--gutter) 0;
+  gap: 12px;
+  padding: 9px 0;
   border-bottom: 1px solid var(--cor-borda);
 }
 
@@ -551,9 +474,9 @@ button:hover {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--gutter);
-  margin-top: var(--gutter);
-  padding-top: var(--gutter);
+  gap: 12px 24px;
+  margin-top: 48px;
+  padding-top: 14px;
   border-top: 1px solid var(--cor-borda);
 }
 
@@ -576,44 +499,25 @@ button:hover {
   background: var(--cor-primaria);
 }
 
-/* ---------- 7. Faixa de tecnologias ---------- */
+/* ---------- 5. Faixa de tecnologias ---------- */
 
 .faixa {
   overflow: hidden;
-  padding: var(--gutter) 0;
+  padding: 14px 0;
   border-top: 1px solid var(--cor-borda);
   border-bottom: 1px solid var(--cor-borda);
-  background: var(--cor-superficie);
-  position: relative;
-  z-index: 0;
-}
-
-.faixa::before {
-  content: "0123456789/P0";
-  position: absolute;
-  inset: 0;
-  font-family: var(--fonte-mono);
-  font-size: 12px;
-  letter-spacing: 0.3em;
-  color: rgba(210, 74, 28, 0.08);
-  line-height: 1;
-  white-space: pre;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.3;
 }
 
 .faixa-trilho {
   display: flex;
   align-items: center;
-  gap: var(--gutter);
+  gap: 40px;
   width: max-content;
   animation: deslizar 46s linear infinite;
-  position: relative;
-  z-index: 1;
 }
 
 .faixa-trilho span {
+  position: relative;
   font-family: var(--fonte-mono);
   font-size: 10px;
   text-transform: uppercase;
@@ -638,26 +542,25 @@ button:hover {
   }
 }
 
-/* ---------- 8. Seções e títulos ---------- */
+/* ---------- 6. Seções e títulos ---------- */
 
 .secao {
-  padding: var(--secao-gap) 0;
+  padding: 88px 0;
   border-top: 1px solid var(--cor-borda);
-  border-bottom: 1px solid var(--cor-borda);
   scroll-margin-top: 84px;
 }
 
 .secao-cabecalho {
   display: grid;
   grid-template-columns: 180px minmax(0, 1fr);
-  gap: var(--gutter);
+  gap: 32px;
   align-items: start;
-  padding-bottom: var(--secao-gap);
+  padding-bottom: 44px;
 }
 
 .secao-numero {
   margin: 0;
-  padding-top: var(--gutter);
+  padding-top: 8px;
   font-family: var(--fonte-mono);
   font-size: 10px;
   text-transform: uppercase;
@@ -667,7 +570,7 @@ button:hover {
 
 .secao-numero span {
   display: block;
-  margin-bottom: var(--gutter);
+  margin-bottom: 4px;
   color: var(--cor-primaria-clara);
 }
 
@@ -678,7 +581,6 @@ button:hover {
   font-weight: 700;
   line-height: 0.92;
   letter-spacing: -0.01em;
-  max-width: 60ch;
 }
 
 .secao-intro {
@@ -695,7 +597,7 @@ button:hover {
 .duas-colunas {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: var(--secao-gap);
+  gap: 64px;
   align-items: start;
 }
 
@@ -714,7 +616,7 @@ button:hover {
 }
 
 .rotulo {
-  margin: 0 0 var(--secao-gap);
+  margin: 0 0 16px;
   font-family: var(--fonte-mono);
   font-size: 10px;
   font-weight: 500;
@@ -733,14 +635,14 @@ button:hover {
 .lista-tecnica li {
   display: flex;
   gap: 14px;
-  padding: var(--gutter) 0;
+  padding: 13px 0;
   border-bottom: 1px solid var(--cor-borda);
   font-size: 14.5px;
   color: var(--cor-texto-suave);
 }
 
 .lista-tecnica li span {
-  padding-top: var(--gutter);
+  padding-top: 3px;
   font-family: var(--fonte-mono);
   font-size: 9px;
   color: var(--cor-primaria-clara);
@@ -750,24 +652,23 @@ button:hover {
   min-width: 0;
 }
 
-/* ---------- 9. Cards e grades ---------- */
+/* ---------- 7. Cards e grades ---------- */
 
 .grade-cards {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--gutter);
+  gap: 20px;
 }
 
 .cartao {
   display: flex;
   flex-direction: column;
-  padding: var(--secao-gap);
+  padding: 20px;
   background: var(--cor-superficie);
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio);
   box-shadow: var(--sombra);
   transition: border-color 0.2s ease, background-color 0.2s ease;
-  flex: 1 1 auto;
 }
 
 .cartao:hover {
@@ -780,20 +681,18 @@ button:hover {
   font-size: 19px;
   font-weight: 600;
   letter-spacing: -0.01em;
-  max-width: 60ch;
 }
 
 .cartao p {
   font-size: 14.5px;
   color: var(--cor-texto-suave);
-  max-width: 60ch;
 }
 
-.cartao-indice {
+.cartao .cartao-indice {
   display: flex;
   align-items: baseline;
-  gap: var(--gutter);
-  margin-bottom: var(--secao-gap);
+  gap: 8px;
+  margin-bottom: 26px;
   font-family: var(--fonte-mono);
   font-size: 9px;
   text-transform: uppercase;
@@ -801,12 +700,12 @@ button:hover {
   color: var(--cor-texto-fraco);
 }
 
-.cartao-indice span {
+.cartao .cartao-indice span {
   color: var(--cor-primaria-clara);
 }
 
 .cartao-projeto {
-  padding: var(--secao-gap);
+  padding: 28px;
   min-height: 380px;
 }
 
@@ -814,14 +713,14 @@ button:hover {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: var(--gutter);
+  gap: 16px;
 }
 
 .projeto-topo .cartao-indice {
   margin-bottom: 0;
 }
 
-.projeto-tipo {
+.cartao .projeto-tipo {
   margin: 0;
   font-family: var(--fonte-mono);
   font-size: 9px;
@@ -831,27 +730,26 @@ button:hover {
 }
 
 .cartao-projeto h3 {
-  margin: var(--secao-gap) 0 var(--secao-gap);
+  margin: 22px 0 16px;
   font-family: var(--fonte-display);
   font-size: 40px;
   font-weight: 700;
   line-height: 0.92;
   text-transform: uppercase;
   letter-spacing: 0.005em;
-  max-width: 60ch;
 }
 
 .tags {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--gutter);
-  margin: var(--secao-gap) 0;
+  gap: 8px;
+  margin: 20px 0;
   padding: 0;
   list-style: none;
 }
 
 .tags li {
-  padding: var(--gutter) 8px;
+  padding: 4px 8px;
   border: 1px solid var(--cor-borda);
   border-radius: 2px;
   font-family: var(--fonte-mono);
@@ -861,32 +759,31 @@ button:hover {
   color: var(--cor-texto-suave);
 }
 
-.projeto-link {
+.cartao .projeto-link {
   margin-top: auto;
-  padding-top: var(--gutter);
+  padding-top: 8px;
   font-size: 13px;
 }
 
 .projeto-link a {
-  padding-bottom: var(--gutter);
+  padding-bottom: 3px;
   border-bottom: 1px solid var(--cor-primaria);
 }
 
-.projeto-nota {
-  color: var(--cor-texto-fraco) !important;
+.cartao .projeto-nota {
+  color: var(--cor-texto-fraco);
 }
 
-/* ---------- 10. Tabela ---------- */
+/* ---------- 8. Tabela ---------- */
 
 .bloco-tabela {
-  margin-top: var(--secao-gap);
+  margin-top: 56px;
 }
 
 .tabela-container {
   overflow-x: auto;
   border: 1px solid var(--cor-borda);
   border-radius: var(--raio);
-  background: var(--cor-superficie);
 }
 
 table {
@@ -898,7 +795,7 @@ table {
 
 caption {
   caption-side: bottom;
-  padding: var(--gutter);
+  padding: 12px;
   font-family: var(--fonte-mono);
   font-size: 9px;
   text-transform: uppercase;
@@ -909,7 +806,7 @@ caption {
 
 th,
 td {
-  padding: var(--gutter);
+  padding: 12px;
   border-bottom: 1px solid var(--cor-borda);
   text-align: left;
 }
@@ -939,7 +836,7 @@ tbody tr:last-child td {
   border-bottom: none;
 }
 
-/* ---------- 11. Linha do tempo e experiência ---------- */
+/* ---------- 9. Linha do tempo e experiência ---------- */
 
 .linha-do-tempo {
   margin: 0;
@@ -950,19 +847,19 @@ tbody tr:last-child td {
 
 .linha-do-tempo li {
   position: relative;
-  padding: 0 0 var(--secao-gap) 24px;
+  padding: 0 0 30px 24px;
 }
 
 .linha-do-tempo li::before {
   content: "";
   position: absolute;
-  top: calc(var(--secao-gap) / 2 - 3px);
+  top: 7px;
   left: -4px;
   width: 7px;
   height: 7px;
   border-radius: 50%;
   background-color: var(--cor-primaria);
-  box-shadow: 0 0 0 calc(var(--secao-gap) / 2 + 4px) var(--cor-fundo);
+  box-shadow: 0 0 0 4px var(--cor-fundo);
 }
 
 .linha-do-tempo li:last-child {
@@ -971,7 +868,7 @@ tbody tr:last-child td {
 
 .tempo {
   display: block;
-  margin-bottom: calc(var(--secao-gap) / 2 - 3px);
+  margin-bottom: 6px;
   font-family: var(--fonte-mono);
   font-size: 9px;
   text-transform: uppercase;
@@ -981,7 +878,7 @@ tbody tr:last-child td {
 
 .linha-do-tempo strong {
   display: block;
-  margin-bottom: calc(var(--secao-gap) / 4);
+  margin-bottom: 2px;
   font-size: 16px;
   font-weight: 600;
 }
@@ -992,7 +889,7 @@ tbody tr:last-child td {
 }
 
 .cartao-experiencia {
-  padding: var(--secao-gap);
+  padding: 28px;
 }
 
 .cartao-experiencia h3 {
@@ -1004,8 +901,8 @@ tbody tr:last-child td {
   text-transform: uppercase;
 }
 
-.periodo {
-  margin: calc(var(--secao-gap) / 2) 0 calc(var(--secao-gap) / 4);
+.cartao .periodo {
+  margin: 10px 0 4px;
   font-family: var(--fonte-mono);
   font-size: 10px;
   text-transform: uppercase;
@@ -1013,21 +910,21 @@ tbody tr:last-child td {
   color: var(--cor-primaria-clara);
 }
 
-.empresa {
-  margin-bottom: calc(var(--secao-gap) / 2);
+.cartao .empresa {
+  margin-bottom: 16px;
   font-size: 13px;
   color: var(--cor-texto-suave);
 }
 
 .lista-destaque {
-  margin: var(--secao-gap) 0 0;
+  margin: 18px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .lista-destaque li {
   position: relative;
-  padding: calc(var(--secao-gap) / 2) 0 calc(var(--secao-gap) / 2) 18px;
+  padding: 9px 0 9px 18px;
   border-top: 1px solid var(--cor-borda);
   font-size: 13.5px;
   color: var(--cor-texto-suave);
@@ -1037,31 +934,31 @@ tbody tr:last-child td {
   content: "+";
   position: absolute;
   left: 0;
-  top: calc(var(--secao-gap) / 2 + 2px);
+  top: 9px;
   font-family: var(--fonte-mono);
   font-size: 11px;
   color: var(--cor-primaria-clara);
 }
 
-/* ---------- 12. Contato e formulário ---------- */
+/* ---------- 10. Contato e formulário ---------- */
 
 .contato-grade {
   display: grid;
   grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
-  gap: var(--secao-gap);
+  gap: 64px;
   align-items: start;
 }
 
 .contato-info .destaque {
   max-width: 24ch;
-  margin-bottom: var(--secao-gap);
+  margin-bottom: 28px;
   font-size: 21px;
   line-height: 1.45;
   font-weight: 500;
 }
 
 .lista-contato {
-  margin: 0 0 var(--secao-gap);
+  margin: 0 0 28px;
   padding: 0;
   border-top: 1px solid var(--cor-borda);
   list-style: none;
@@ -1069,8 +966,8 @@ tbody tr:last-child td {
 
 .lista-contato li {
   display: grid;
-  gap: var(--gutter);
-  padding: var(--gutter) 0;
+  gap: 4px;
+  padding: 14px 0;
   border-bottom: 1px solid var(--cor-borda);
   font-size: 14.5px;
   color: var(--cor-texto-suave);
@@ -1078,7 +975,7 @@ tbody tr:last-child td {
 
 .lista-contato a {
   width: fit-content;
-  padding-bottom: var(--gutter);
+  padding-bottom: 2px;
   border-bottom: 1px solid var(--cor-borda);
 }
 
@@ -1094,7 +991,7 @@ tbody tr:last-child td {
 }
 
 .cartao-formulario {
-  padding: var(--secao-gap);
+  padding: 28px;
 }
 
 .cartao-formulario h3 {
@@ -1105,12 +1002,12 @@ tbody tr:last-child td {
 }
 
 form {
-  margin-top: var(--gutter);
+  margin-top: 24px;
 }
 
 label {
   display: block;
-  margin-bottom: var(--gutter);
+  margin-bottom: 6px;
   font-family: var(--fonte-mono);
   font-size: 9px;
   font-weight: 500;
@@ -1122,11 +1019,11 @@ label {
 input,
 textarea {
   width: 100%;
-  padding: var(--gutter);
-  margin-bottom: var(--gutter);
+  padding: 10px;
+  margin-bottom: 15px;
   background-color: #0c0c0c;
   border: 1px solid var(--cor-borda);
-  border-radius: var(--raio);
+  border-radius: 6px;
   color: var(--cor-texto);
   font-family: var(--fonte-texto);
   font-size: 15px;
@@ -1150,7 +1047,7 @@ textarea {
 }
 
 #mensagem-retorno {
-  margin-top: var(--gutter);
+  margin-top: 16px;
   font-size: 13.5px;
   font-weight: 500;
 }
@@ -1160,22 +1057,22 @@ textarea {
 }
 
 #mensagem-retorno.erro {
-  padding-left: var(--gutter);
+  padding-left: 12px;
   border-left: 2px solid #ff7a6b;
   color: #ff9c90;
 }
 
 #mensagem-retorno.sucesso {
-  padding-left: var(--gutter);
+  padding-left: 12px;
   border-left: 2px solid #7fc796;
   color: #9fd9b1;
 }
 
-/* ---------- 13. Rodapé ---------- */
+/* ---------- 11. Rodapé ---------- */
 
 footer {
-  margin-top: var(--gutter);
-  padding: var(--hero-gap) 0 var(--gutter);
+  margin-top: 24px;
+  padding: 56px 0 24px;
   border-top: 1px solid var(--cor-borda);
   overflow: hidden;
 }
@@ -1187,14 +1084,14 @@ footer {
 }
 
 .footer-marca {
-  margin: 0 0 var(--secao-gap);
+  margin: 0 0 32px;
   font-family: var(--fonte-display);
   font-size: clamp(3rem, 11vw, 8rem);
   font-weight: 800;
   line-height: 0.8;
   text-transform: uppercase;
   letter-spacing: -0.02em;
-  color: var(--cor-fundo);
+  color: #171717;
 }
 
 .footer-linha {
@@ -1202,8 +1099,8 @@ footer {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: var(--gutter) 24px;
-  padding-top: var(--gutter);
+  gap: 10px 24px;
+  padding-top: 16px;
   border-top: 1px solid var(--cor-borda);
   font-family: var(--fonte-mono);
   font-size: 9.5px;
@@ -1229,7 +1126,17 @@ footer {
   color: var(--cor-primaria-clara);
 }
 
-/* ---------- 14. Responsividade (até 768px) ---------- */
+/* ---------- 12. Responsividade (até 768px) ---------- */
+
+@media (max-width: 1080px) {
+  .topo-status {
+    display: none;
+  }
+
+  nav ul {
+    gap: 16px;
+  }
+}
 
 @media (max-width: 768px) {
   html {
@@ -1239,14 +1146,14 @@ footer {
   header {
     flex-direction: column;
     text-align: center;
-    gap: var(--gutter);
-    padding: var(--gutter) 6vw;
+    gap: 15px;
+    padding: 14px 6vw;
   }
 
   .topo-barra {
     width: 100%;
     justify-content: space-between;
-    gap: var(--gutter);
+    gap: 12px;
   }
 
   .topo-status {
@@ -1272,14 +1179,14 @@ footer {
 
   nav ul {
     flex-direction: column;
-    gap: var(--gutter);
-    padding: var(--secao-gap) 0 var(--gutter);
+    gap: 10px;
+    padding: 16px 0 6px;
     border-top: 1px solid var(--cor-borda);
   }
 
   nav a {
     justify-content: center;
-    padding: var(--gutter) 0;
+    padding: 6px 0;
     font-size: 11px;
   }
 
@@ -1288,20 +1195,20 @@ footer {
   }
 
   main {
-    padding: 0 var(--gutter);
+    padding: 0 20px;
   }
 
   .hero {
-    padding-top: var(--gutter);
+    padding-top: 36px;
   }
 
   .hero-nome {
-    margin: var(--secao-gap) 0 var(--secao-gap);
+    margin: 28px 0 28px;
   }
 
   .hero-base {
     grid-template-columns: 1fr;
-    gap: var(--secao-gap);
+    gap: 36px;
   }
 
   .hero-funcao {
@@ -1310,17 +1217,17 @@ footer {
   }
 
   .hero-acoes {
-    gap: var(--gutter);
+    gap: 18px;
   }
 
   .hero-lateral {
     padding-left: 0;
-    padding-top: var(--gutter);
+    padding-top: 28px;
     border-left: none;
     border-top: 1px solid var(--cor-borda);
     grid-template-columns: 180px minmax(0, 1fr);
     align-items: start;
-    gap: var(--gutter);
+    gap: 24px;
   }
 
   .hero-dados {
@@ -1328,17 +1235,17 @@ footer {
   }
 
   .hero-rodape {
-    margin-top: var(--gutter);
+    margin-top: 32px;
   }
 
   .secao {
-    padding: var(--secao-gap) 0;
+    padding: 60px 0;
   }
 
   .secao-cabecalho {
     grid-template-columns: 1fr;
-    gap: var(--gutter);
-    padding-bottom: var(--gutter);
+    gap: 12px;
+    padding-bottom: 32px;
   }
 
   .secao-numero {
@@ -1357,7 +1264,7 @@ footer {
   .duas-colunas,
   .contato-grade {
     grid-template-columns: 1fr;
-    gap: var(--secao-gap);
+    gap: 36px;
   }
 
   .grade-cards {
@@ -1370,7 +1277,7 @@ footer {
 
   .cartao-projeto {
     min-height: 0;
-    padding: var(--gutter);
+    padding: 22px;
   }
 
   .cartao-projeto h3 {
@@ -1378,7 +1285,7 @@ footer {
   }
 
   .bloco-tabela {
-    margin-top: var(--gutter);
+    margin-top: 40px;
   }
 
   table {
@@ -1387,12 +1294,12 @@ footer {
 
   th,
   td {
-    padding: calc(var(--gutter) / 2) calc(var(--gutter) / 4);
+    padding: 10px 8px;
   }
 
   .cartao-experiencia,
   .cartao-formulario {
-    padding: var(--gutter);
+    padding: 22px;
   }
 
   .cartao-experiencia h3 {
@@ -1406,7 +1313,7 @@ footer {
   }
 
   .footer-marca {
-    margin-bottom: var(--gutter);
+    margin-bottom: 24px;
   }
 }
 
@@ -1416,9 +1323,8 @@ footer {
   }
 
   .retrato img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 1 / 1;
+    width: 180px;
+    height: 180px;
   }
 
   .hero-acoes {
@@ -1431,7 +1337,7 @@ footer {
   }
 }
 
-/* ---------- 15. Movimento reduzido ---------- */
+/* ---------- 13. Movimento reduzido ---------- */
 
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -1447,43 +1353,4 @@ footer {
   *::after {
     transition-duration: 0.01ms !important;
   }
-}
-
-/* ---------- 16. Criativo: reveals e estados ---------- */
-
- /* Efeito de reveal "escrita" de texto - ativado via data-shown */
- .reveal-text[data-shown="true"] .traço-ativo {
-   animation: escrita 0.5s ease-out forwards;
- }
-
- @keyframes escrita {
-   from { width: 0; }
-   to { width: 100%; }
- }
-
- /* Estado hover criativo em cards */
- .cartao:has(:hover) {
-   border-color: var(--cor-primaria-clara);
- }
-
- /* Focus ring criativo */
- input:focus-visible,
- textarea:focus-visible {
-   border-color: var(--cor-primaria);
-   outline: 2px solid var(--cor-primaria);
-   outline-offset: 1px;
-}
-
-/* Scrollbar criativo */
-::-webkit-scrollbar {
-  width: 4px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--cor-fundo);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--cor-primaria);
-  border-radius: 2px;
 }

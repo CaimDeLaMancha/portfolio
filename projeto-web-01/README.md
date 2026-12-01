@@ -13,16 +13,16 @@ O site reúne, em uma página única e responsiva:
 
 - **Perfil:** apresentação, interesses e o que estou estudando no momento.
 - **Competências:** cards com habilidades, tabela de ferramentas e experiência como jovem aprendiz.
-- **Projetos:** portfólio publicado e diversos projetos pessoais/acadêmicos.
+- **Projetos:** portfólio publicado e sistema de controle de estoque em Python.
 - **Trajetória:** linha do tempo de formação e prática profissional.
 - **Formulário de contato** com validação e mensagem de retorno em JavaScript.
 
 ## Identidade visual
 
-- Tema editorial dark: fundo `#0a0a0a`, superfícies `#101010` e acento em laranja queimado `#d24a1c`.
+- Tema escuro editorial: fundo `#0a0a0a`, superfícies `#101010` e um único acento em laranja queimado.
 - Tipografia: **Big Shoulders Display** (títulos), **Instrument Sans** (texto) e **IBM Plex Mono** (rótulos e dados).
-- Linhas finas (hairline), numeração de seções, tabela e cards com bordas discretas, sem gradientes ou efeitos decorativos.
-- Menu compacto com botão de abertura em telas de até 768px, versão empilhada exigida no roteiro.
+- Linhas finas, numeração de seções, tabela e cards com bordas discretas, sem gradientes ou efeitos decorativos.
+- Menu compacto com botão de abertura em telas de até 768px, além da versão empilhada exigida no roteiro.
 - Movimento reduzido respeitado via `prefers-reduced-motion`.
 
 ## Estrutura de arquivos
@@ -66,7 +66,7 @@ Não há dependências, instalação ou etapa de build. O site é 100% estático
 - Layout com Flexbox e CSS Grid, variáveis CSS, reset global e media query para telas de até 768px.
 - Acessibilidade: link "pular para o conteúdo", foco visível, `aria-labelledby`, `aria-live`, `role="status"` e menu com `aria-expanded`.
 - HTML validado no W3C Markup Validator sem erros ou avisos.
-- CSS validado no W3C CSS Validator sem erros. Restam 38 alertas informativos do próprio validador sobre variáveis CSS ("not statically checked"), inerentes ao uso de variáveis exigido na atividade.
+- CSS validado no W3C CSS Validator sem erros. Restam 4 alertas informativos do próprio validador sobre variáveis CSS ("not statically checked"), inerentes ao uso de variáveis exigido na atividade.
 
 ## Validação
 
@@ -77,37 +77,6 @@ Não há dependências, instalação ou etapa de build. O site é 100% estático
 
 **Caio Miguel Dias Pereira** — Montes Claros/MG
 GitHub: <https://github.com/CaimDeLaMancha>
-
----
-
-## Projetos Destacados
-
-Além do portfolio, mantenho os seguintes projetos pessoais, desenvolvidos ao longo do curso e em estudo privado:
-
-### 1. Automação de Remessas
-- **Sistema de processamento de remessas** com Python, integração de APIs e manipulação de arquivos Excel.
-- **Tecnologias:** Python, OpenPyXL, APIs, automação de processos, ambientes virtuais.
-- **Foco:** Tratamento de dados, organização de informações, geração de relatórios estruturados.
-- **Link:** Disponível no GitHub sob nome de usuário CaimDeLaMancha.
-
-### 2. KANG — Sistema para Barbearias
-- **Sistema SaaS** de gestão para salões e barbearias: agenda, atendimento, caixa, comissão e relatórios.
-- **Tecnologias:** Next.js 15, TypeScript, NestJS, PostgreSQL, Docker, pnpm workspaces.
-- **Foco:** Multi-tenancy (isolamento por organização), painéis de controle, workflows de comissão.
-- **Link:** Disponível no GitHub sob nome de usuário CaimDeLaMancha.
-
-### 3. KITCHO — Gestão de Cardápios Digitais
-- **Plataforma B2B** para gestão de cardápios digitais interativos: QR Code na mesa, pedidos em tempo real, precificação dinâmica e painel de cozinha (KDS).
-- **Tecnologias:** HTML5, CSS3, JavaScript, planejando integração com Node.js e bancos de dados.
-- **Foco:** Experiência do usuário, interfaces responsivas, sistemas de pedidos.
-- **Link:** Disponível no GitHub sob nome de usuário CaimDeLaMancha.
-
----
-
-## Integração Rápida
-
-🌐 **Portfólio:** https://caimdelamancha.github.io/meu-portfolio()
-📦 **GitHub Principal:** https://github.com/CaimDeLaMancha/portfolio
 
 ---
 
