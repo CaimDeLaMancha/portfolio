@@ -4,15 +4,15 @@ Site de portfólio desenvolvido com **HTML5, CSS3 e JavaScript puro**, sem frame
 
 ## Site publicado
 
-- **Portfólio:** <https://caimdelamancha.github.io/meu-portfolio/>
-- **Repositório:** <https://github.com/CaimDeLaMancha/meu-portfolio>
+- **Repositório:** <https://github.com/CaimDeLaMancha/portfolio>
+- **Site (GitHub Pages):** <https://caimdelamancha.github.io/portfolio/>
 
 ## Sobre o projeto
 
 O site reúne, em uma página única e responsiva:
 
 - **Perfil:** apresentação, interesses e o que estou estudando no momento.
-- **Competências:** cards com habilidades, tabela de ferramentas e experiência como jovem aprendiz.
+- **Competências:** cards com habilidades, tabela de horários de disponibilidade e experiência como jovem aprendiz.
 - **Projetos:** portfólio publicado e sistema de controle de estoque em Python.
 - **Trajetória:** linha do tempo de formação e prática profissional.
 - **Formulário de contato** com validação e mensagem de retorno em JavaScript.

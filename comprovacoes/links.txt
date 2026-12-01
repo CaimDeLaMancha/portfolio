@@ -6,16 +6,16 @@ Disciplina: Linguagem de Programação para Web
 Data: 30/11/2026
 
 GitHub Pages:
-https://caimdelamancha.github.io/meu-portfolio/
+https://caimdelamancha.github.io/portfolio/
 
 Repositório GitHub:
-https://github.com/CaimDeLaMancha/meu-portfolio
+https://github.com/CaimDeLaMancha/portfolio
 
-Validação HTML:
-https://validator.w3.org/nu/?doc=https%3A%2F%2Fcaimdelamancha.github.io%2Fmeu-portfolio%2F
+Validação HTML (W3C Nu, arquivo local, 01/12/2026):
+https://validator.w3.org/nu/?out=json (upload local) — resultado: 0 erros, 0 avisos (ver comprovacoes/validacao-html.json)
 
-Validação CSS:
-https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fcaimdelamancha.github.io%2Fmeu-portfolio%2Fcss%2Fstyle.css&profile=css3svg
+Validação CSS (W3C Jigsaw, arquivo local, 01/12/2026):
+https://jigsaw.w3.org/css-validator/ — resultado: válido, 0 erros, 38 avisos sobre variáveis CSS (ver comprovacoes/validacao-css.json)
 
 Resultados:
 - HTML: 0 erros e 0 avisos no W3C Markup Validator.

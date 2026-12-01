@@ -417,7 +417,6 @@ button:hover {
   object-fit: cover;
   border: 1px solid var(--cor-borda);
   border-radius: 12px;
-  filter: grayscale(1) contrast(1.05);
 }
 
 .retrato figcaption {
