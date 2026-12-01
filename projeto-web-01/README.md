@@ -80,76 +80,34 @@ GitHub: <https://github.com/CaimDeLaMancha>
 
 ---
 
-## Projetos Adicionais — Repositório GitHub
+## Projetos Destacados
 
-Além do portfolio presente neste repositório, mantenho os seguintes projetos pessoais e acadêmicos no GitHub:
+Além do portfolio, mantenho os seguintes projetos pessoais, desenvolvidos ao longo do curso e em estudo privado:
 
-### 1. Projeto Ω – Ômega
-- **Categoria:** Projeto pessoal de orquestração de IA
-- **Status:** Planejamento e desenvolvimento progressivo
-- **Descrição:** Sistema personalizado de organização, automação e orquestração de inteligências artificiais. Arquitetura central capaz de coordenar diferentes agentes de IA, distribuir tarefas conforme suas especialidades, integrar ferramentas e organizar informações em uma estrutura de conhecimento persistente.
-- **Tecnologias:** OpenCode, OpenRouter, modelos de linguagem, Git, agentes de IA, automação, APIs, MCP, LSP e ferramentas de desenvolvimento assistido.
-- **Link:** <https://github.com/CaimDeLaMancha/projeto-omega>
+### 1. Automação de Remessas
+- **Sistema de processamento de remessas** com Python, integração de APIs e manipulação de arquivos Excel.
+- **Tecnologias:** Python, OpenPyXL, APIs, automação de processos, ambientes virtuais.
+- **Foco:** Tratamento de dados, organização de informações, geração de relatórios estruturados.
+- **Link:** Disponível no GitHub sob nome de usuário CaimDeLaMancha.
 
-### 2. FlowMind
-- **Categoria:** SaaS de gestão integrada de chamados
-- **Status:** Planejamento e estruturação do MVP
-- **Descrição:** Plataforma proposta de gestão integrada de chamados e solicitações empresariais. Arquitetura multiempresa com controle de permissões, SLAs, dashboards e API.
-- **Funcionalidades do MVP:** Autenticação de usuários, gestão de empresas e usuários, organização de setores, categorias e subcategorias, controle de prioridades, definição de SLAs, atribuição de chamados, comentários e anexos, histórico de alterações, dashboards e API.
-- **Conceitos técnicos:** Desenvolvimento SaaS, arquitetura multiempresa, controle de acesso, gestão de permissões, modelagem de dados, APIs, gestão de processos, planejamento de software, documentação técnica.
-- **Link:** <https://github.com/CaimDeLaMancha/flowmind>
+### 2. KANG — Sistema para Barbearias
+- **Sistema SaaS** de gestão para salões e barbearias: agenda, atendimento, caixa, comissão e relatórios.
+- **Tecnologias:** Next.js 15, TypeScript, NestJS, PostgreSQL, Docker, pnpm workspaces.
+- **Foco:** Multi-tenancy (isolamento por organização), painéis de controle, workflows de comissão.
+- **Link:** Disponível no GitHub sob nome de usuário CaimDeLaMancha.
 
-### 3. Estoque TI
-- **Categoria:** Gestão patrimonial web
-- **Status:** MVP e experimentação
-- **Descrição:** Aplicação web voltada à organização de equipamentos e ativos de TI, com foco em controle patrimonial, consulta de informações e acompanhamento do estado dos equipamentos.
-- **Funcionalidades:** Cadastro de equipamentos, consulta de patrimônio, edição e exclusão de registros, pesquisa e filtros, exportação de dados, histórico e auditoria, organização por filial, controle de estados dos equipamentos, controle de sessão e segurança básica.
-- **Tecnologias:** Desenvolvimento web, operações CRUD, Playwright, testes automatizados, modelagem de informações, gestão de patrimônio, organização de requisitos.
-- **Link:** <https://github.com/CaimDeLaMancha/estoque-ti>
+### 3. KITCHO — Gestão de Cardápios Digitais
+- **Plataforma B2B** para gestão de cardápios digitais interativos: QR Code na mesa, pedidos em tempo real, precificação dinâmica e painel de cozinha (KDS).
+- **Tecnologias:** HTML5, CSS3, JavaScript, planejando integração com Node.js e bancos de dados.
+- **Foco:** Experiência do usuário, interfaces responsivas, sistemas de pedidos.
+- **Link:** Disponível no GitHub sob nome de usuário CaimDeLaMancha.
 
-### 4. Automação de Remessas
-- **Categoria:** Automação de processos administrativos
-- **Status:** Desenvolvimento e aprimoramento
-- **Descrição:** Automação em Python para processamento de remessas e organização de informações. Integração com APIs, manipulação de arquivos Excel com OpenPyXL, criptografia de configurações, ambientes virtuais Python.
-- **Atividades:** Organização de dados, integração com serviços externos, processamento de informações, manipulação de planilhas, geração de arquivos de saída, organização de configurações, automação de etapas operacionais.
-- **Tecnologias:** Python, APIs, OpenPyXL, planilhas Excel, variáveis de ambiente (".env"), criptografia aplicada ao armazenamento de configurações, ambientes virtuais Python.
-- **Link:** <https://github.com/CaimDeLaMancha/automacao-remessas>
-
-### 5. BANDO
-- **Categoria:** Aplicativo conceitual de organização e gamificação familiar
-- **Status:** Concepção e estruturação
-- **Descrição:** Proposta de aplicativo que busca aproximar famílias por meio de organização, atividades, responsabilidades e elementos de gamificação. Combina tarefas cotidianas, atividades educativas e mecanismos de progressão, criando uma experiência interativa para incentivar a participação de crianças e responsáveis na rotina familiar.
-- **Funcionalidades propostas:** Sistema de missões e tarefas familiares, organização de atividades e responsabilidades, recompensas e progressão, personagens personalizáveis, ambientes virtuais, atividades educativas, organização de eventos e compromissos, integração entre rotina real e elementos de jogo.
-- **Áreas envolvidas:** Concepção de produto, planejamento de funcionalidades, experiência do usuário, gamificação, organização de informações, pesquisa e desenvolvimento de ideias.
-- **Link:** <https://github.com/CaimDeLaMancha/bando>
-
-## Roadmap de Desenvolvimento
-
-### Curto Prazo (1-3 meses)
-- [ ] Adicionar 2-3 novos projetos ao portfólio
-- [ ] Melhorar READMEs com badges de validação e tecnologias
-- [ ] Otimizar perfil do LinkedIn com headline estratégica
-- [ ] Entrar em contato com 3-5 empresas para vagas de estágio/júnior
-
-### Médio Prazo (3-6 meses)
-- [ ] Projeto público com README estratégico no GitHub
-- [ ] Participação em hackathon ou desafio de código
-- [ ] Expandir portfolio com projetos full-stack
-- [ ] Especialização em uma área (Front-end, Python/IA, ou Infraestrutura)
-
-### Longo Prazo (6-12 meses)
-- [ ] Transição para posição full-time ou estágio remunerado
-- [ ] Contribuição em projetos open-source
-- [ ] Especialização técnica avançada
-- [ ] Mentoria ou participação em comunidades de tecnologia
+---
 
 ## Integração Rápida
 
-🌐 **Portfólio:** https://caimdelamancha.github.io/meu-portfolio/
+🌐 **Portfólio:** https://caimdelamancha.github.io/meu-portfolio()
 📦 **GitHub Principal:** https://github.com/CaimDeLaMancha/portfolio
-🤖 **Outros Repositórios:** Vários projetos em desenvolvimento
-💼 **LinkedIn:** Disponível para conexão (Montes Claros/MG | Remoto/Híbrido)
-📄 **Comprovações:** https://github.com/CaimDeLaMancha/portfolio/tree/main/comprovacoes
 
 ---
 
