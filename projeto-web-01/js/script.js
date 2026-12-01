@@ -6,7 +6,7 @@
      2. Abrir e fechar o menu em telas pequenas
      3. Destacar no menu a seção que está sendo lida
      4. Atualizar o ano e o horário local no rodapé
-   ===================================================================== */
+===================================================================== */
 
 /* ---------- 1. Formulário de contato ---------- */
 
