@@ -18,7 +18,7 @@ O site reúne, em uma página única, as seguintes áreas:
 
 - **Perfil:** Apresentação pessoal, formação e interesses de estudo
 - **Competências:** Cards organizados com CSS Grid, tabela de horários de disponibilidade e experiência como jovem aprendiz
-- **Projetos:** Portfólio próprio (HTML5/CSS3/JS), sistema de controle de estoque em Python, FlowMind (SaaS de gestão de chamados), Automação de Remessas (processos com GED Claro), Estoque TI (controle patrimonial) e Projeto Ômega (orquestração de IA)
+- **Projetos:** Portfólio próprio (HTML5/CSS3/JS), sistema de controle de estoque em Python, FlowMind (SaaS de gestão de chamados), Automação de Remessas (processos com GED Claro), Estoque TI (controle patrimonial), Projeto Ômega (orquestração de IA) e Bomm Paladar (site personalizado para restaurante)
 - **Trajetória:** Linha do tempo de formação e prática profissional
 - **Contato:** Formulário com validação em JavaScript
 
